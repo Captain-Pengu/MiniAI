@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/general/maarif_rehber",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye Yüzyılı Maarif Modeli (2026-2027) tüm 95 dersin resmi ünite, tema, öğrenme çıktıları, kazanım kodları ve haftalık ders çizelgeleri rehberi",
+  "keywords": ["maarif", "müfredat", "mufredat", "kazanım", "kazanim", "öğrenme çıktısı", "tema", "ünite", "ders çizelgesi", "seçmeli ders", "din kültürü", "müzik", "görsel sanatlar", "beden eğitimi", "afet bilinci", "hukuk", "astronomi"],
+  "system_hint": "Resmi 2026 Turkiye Yuzyili Maarif Modeli tema, unite ve ogrenme ciktisi kodlarina sadik kalarak net ve duzenli Turkce yanit ver; ASLA JSON veya kod blogu uretme."
+}

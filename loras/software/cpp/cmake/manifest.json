@@ -1,0 +1,7 @@
+{
+  "path": "software/cpp/cmake",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "C++20 derleme, CMakeLists.txt, MSVC, CUDA ve kütüphane bağlama",
+  "keywords": ["cpp", "c++", "c++20", "cmake", "cmakelists", "msvc", "cuda", "linker"]
+}

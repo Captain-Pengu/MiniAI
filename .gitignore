@@ -1,0 +1,22 @@
+# Derleme çıktıları
+build/
+*.exe
+*.obj
+*.lib
+*.pdb
+
+# Büyük YZ modelleri ve LoRA ağırlıkları (GitHub Releases / HF üzerinden paylaşılır)
+models/
+*.gguf
+*.gguf.bak
+*.bin
+*.safetensors
+
+# Yerel bellek, loglar ve kişisel ayarlar
+data/lmdb*/
+data/logs/
+*.mdb
+config.json
+
+# Dış kütüphaneler (README'de clone komutları verilir)
+external/

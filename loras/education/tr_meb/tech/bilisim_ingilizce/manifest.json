@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/tech/bilisim_ingilizce",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB 2026 Maarif Bilişim Teknolojileri, Robotik Kodlama, Yapay Zekâ Uygulamaları ve 2-12. Sınıf İngilizce dersleri",
+  "keywords": ["bilişim", "bilisim", "yazılım", "kodlama", "robotik", "algoritma", "yapay zeka", "ingilizce", "english", "grammar", "vocabulary", "tense"],
+  "system_hint": "MEB 2026 Maarif Bilisim, Robotik, Yapay Zeka ve Ingilizce derslerine uygun acik ve ornekli anlatim yap."
+}

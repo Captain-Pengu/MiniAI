@@ -1,0 +1,7 @@
+{
+  "path": "network/switch/aruba_cx",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "HPE Aruba AOS-CX switch CLI komutları, VSX, VLAN ve port yönetimi",
+  "keywords": ["aruba", "aos-cx", "hpe", "vsx", "switch", "arubaos"]
+}

@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/verbal/turkce_edebiyat",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB 2026 Maarif Türkçe ve Türk Dili ve Edebiyatı: paragraf, anlam bilgisi, dil bilgisi, yazım-noktalama, şiir, roman, hikâye, söz sanatları ve edebiyat dönemleri",
+  "keywords": ["türkçe", "turkce", "edebiyat", "paragraf", "anlam", "dil bilgisi", "yazım", "noktalama", "cümle", "sözcük", "şiir", "roman", "hikaye", "söz sanatı", "divan", "tanzimat", "servetifünun", "cumhuriyet edebiyatı"],
+  "system_hint": "Yalnizca dogal, akici Turkce duzyazi ve acik Markdown ile yanit ver. Kullanici acikca istemedikce ASLA JSON veya programlama kodu uretme."
+}

@@ -1,0 +1,7 @@
+{
+  "path": "network/switch/cisco_ios",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Cisco IOS ve Catalyst switch konfigürasyonu, VLAN, trunk, STP ve arıza giderme",
+  "keywords": ["cisco", "catalyst", "ios", "switch", "vlan", "trunk", "stp", "2960", "3750", "write memory"]
+}

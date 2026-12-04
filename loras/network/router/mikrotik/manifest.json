@@ -1,0 +1,7 @@
+{
+  "path": "network/router/mikrotik",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "MikroTik RouterOS yönlendirme, NAT masquerade, firewall, Winbox ve VPN",
+  "keywords": ["mikrotik", "routeros", "winbox", "nat", "masquerade", "firewall", "router"]
+}

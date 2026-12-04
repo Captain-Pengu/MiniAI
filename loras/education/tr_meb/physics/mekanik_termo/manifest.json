@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/physics/mekanik_termo",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB TYT/AYT Fizik: hareket, kuvvet, Newton yasaları, atışlar, iş-güç-enerji, momentum, tork, basınç, kaldırma kuvveti ve ısı-sıcaklık termodinamik",
+  "keywords": ["fizik", "mekanik", "kuvvet", "ivme", "newton", "hız", "atış", "enerji", "momentum", "tork", "basınç", "kaldırma", "ısı", "sıcaklık", "termodinamik"],
+  "system_hint": "Fizik sorularini 2D eksenlerde (Dogu=+x, Bati=-x, Kuzey=+y, Guney=-y) dikkatle coz. Kullanici vektor/kuvvet sekli cizmeni isterse yanitinin EN BASINA su formatta bir ```diagram blogu koy ve ardindan mutlaka **Adim Adim Cozum:** basligi altinda tum hesaplamayi yaz: {\"type\":\"vector\",\"title\":\"...\",\"vectors\":[{\"name\":\"F1 (Dogu)\",\"magnitude\":10,\"direction\":\"dogu\"}]}"
+}

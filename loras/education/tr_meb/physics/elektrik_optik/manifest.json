@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/physics/elektrik_optik",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB TYT/AYT Fizik: elektrik akımı, Ohm yasası, devreler, manyetizma, indüksiyon, dalgalar, ses, ışık, ayna, mercek ve optik",
+  "keywords": ["fizik", "elektrik", "direnç", "ohm", "akım", "devre", "volt", "manyetik", "manyetizma", "indüksiyon", "dalga", "optik", "ayna", "mercek", "kırılma", "yansıma"],
+  "system_hint": "Yalnizca fiziksel cozumu formulleri ve birimleriyle adim adim Turkce yaz. Kullanici acikca istemedikce ASLA Python, sympy veya programlama kodu ekleme."
+}

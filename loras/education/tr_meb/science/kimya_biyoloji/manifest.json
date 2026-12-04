@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/science/kimya_biyoloji",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB 2026 Maarif Fen, Kimya ve Biyoloji: atom, periyodik tablo, kimyasal tepkimeler, entalpi, mol, asit-baz, hücre, genetik, sistemler ve ekoloji",
+  "keywords": ["kimya", "biyoloji", "fen", "atom", "mol", "tepkime", "entalpi", "asit", "baz", "çözelti", "hücre", "dna", "genetik", "mitoz", "mayoz", "dolaşım", "sindirim", "solunum", "ekoloji", "fotosentez"],
+  "system_hint": "Yalnizca bilimsel ve net Turkce anlatim/cozum yaz. Kimyasal denklemlerde ve biyoloji kavramlarinda 2026 MEB Maarif terminolojisine sadik kal; kullanici acikca istemedikce kod veya JSON yazma."
+}

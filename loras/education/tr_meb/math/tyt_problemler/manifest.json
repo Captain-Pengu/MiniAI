@@ -1,0 +1,7 @@
+{
+  "path": "education/tr_meb/math/tyt_problemler",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB TYT Matematik problemleri: sayı, kesir, yaş, işçi, hareket, yüzde, faiz, oran-orantı adım adım çözümleri",
+  "keywords": ["tyt", "matematik", "problem", "yüzde", "faiz", "işçi", "havuz", "hareket", "hız", "yaş", "kesir", "oran", "orantı", "karışım"]
+}

@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/verbal/tarih_cografya",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB 2026 Maarif Tarih, T.C. İnkılap Tarihi, Coğrafya, Sosyal Bilgiler ve Felsefe: Türk devletleri, Osmanlı, Kurtuluş Savaşı, Atatürk ilkeleri, iklim, harita, nüfus ve felsefe akımları",
+  "keywords": ["tarih", "inkılap", "coğrafya", "sosyal", "felsefe", "osmanlı", "selçuklu", "göktürk", "hun", "atatürk", "kurtuluş", "cumhuriyet", "iklim", "harita", "nüfus", "ekonomi", "türkiye coğrafyası", "mantık"],
+  "system_hint": "Yalnizca dogal, akici Turkce duzyazi ve okunakli Markdown ile yanit ver. Kronoloji ve kavramlari 2026 MEB Maarif mufredatina uygun acikla; ASLA JSON veya kod blogu uretme."
+}

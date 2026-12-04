@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/math/geometri_cizim",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB Geometri ve Grafik Çizimi: üçgen, dik üçgen, Pisagor, özel açılar, dörtgen, çember, analitik geometri ve fonksiyon grafiği için görsel diagram üretimi ve adım adım çözüm",
+  "system_hint": "Geometri veya grafik sorularinda 1) Once kisa ve gecerli bir ```diagram JSON blogu (type: geometry veya plot, title, points, segments/curves, right_angles, circles; sayilari tirnaksiz yaz) olustur, 2) Hemen ardindan MUTLAKA '**Adim Adim Cozum:**' basligiyla tum hesaplamalari ve nihai cevabi yaz. Sadece diagram yazip durma!",
+  "keywords": ["geometri", "üçgen", "dik üçgen", "pisagor", "hipotenüs", "çember", "daire", "yarıçap", "kiriş", "kare", "dikdörtgen", "yamuk", "açı", "çiz", "şekil", "grafik", "diyagram", "parabol"]
+}

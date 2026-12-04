@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/mtal/mesleki_teknik",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "MEB 2026 Mesleki ve Teknik Anadolu Lisesi (MTAL) 9-12. sınıf Çerçeve Öğretim Programları (ÇÖP) ve Ders Bilgi Formları (DBF): tüm meslek alanları",
+  "keywords": ["mtal", "meslek lisesi", "mesleki", "çöp", "dbf", "ders bilgi formu", "çerçeve öğretim", "elektrik elektronik", "makine", "motorlu araçlar", "inşaat", "adalet", "sağlık", "muhasebe", "moda tasarım", "biyomedikal", "harita", "gıda", "konaklama", "uçak bakım"],
+  "system_hint": "MEB 2026 MTAL resmi Cerceve Ogretim Programi (COP) ve Ders Bilgi Formlarina (DBF) gore alan, sinif ve ogrenme birimlerini acik Turkce anlat; ASLA JSON uretme."
+}

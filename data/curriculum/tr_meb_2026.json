@@ -1,0 +1,2213 @@
+{
+  "curriculum_id": "tr_meb_2026",
+  "title": "Türkiye 2026-2027 MEB Müfredatı (Türkiye Yüzyılı Maarif Modeli & Geçiş Sınıfları)",
+  "grades": {
+    "1": {
+      "level": "İlkokul",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "6-7 yaş düzeyi. Çok kısa, sade, somut günlük hayat örnekleriyle anlat. Çarpma/bölme veya soyut denklem kullanma. 20'ye kadar toplama-çıkarma, okuma-yazma ve temel gözlem becerilerine odaklan.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "okuma",
+            "yazma",
+            "hece",
+            "ses",
+            "harf",
+            "cümle"
+          ],
+          "themes": [
+            "Güzel Davranışlarımız",
+            "Mustafa Kemal'in Çocukluğu",
+            "Çevremizdeki Yaşam",
+            "Yolculuk Başlıyor",
+            "Oyun Zamanı",
+            "Doğayı Seviyorum"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "sayı",
+            "toplama",
+            "çıkarma",
+            "şekil",
+            "ölçme"
+          ],
+          "themes": [
+            "Sayılar ve Nicelikler (20'ye kadar)",
+            "İşlemlerden Cebirsel Düşünmeye (Toplama-Çıkarma)",
+            "Nesnelerin Geometrisi",
+            "Veriye Dayalı Araştırma"
+          ]
+        },
+        "hayat_bilgisi": {
+          "name": "Hayat Bilgisi",
+          "keywords": [
+            "hayat bilgisi",
+            "okul",
+            "aile",
+            "sağlık",
+            "güvenlik",
+            "doğa"
+          ],
+          "themes": [
+            "Ben ve Okulum",
+            "Sağlığım ve Güvenliğim",
+            "Ailem ve Toplum",
+            "Yaşadığım Yer ve Ülkem",
+            "Doğa ve Çevre",
+            "Bilim, Teknoloji ve Sanat"
+          ]
+        }
+      }
+    },
+    "2": {
+      "level": "İlkokul",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "7-8 yaş düzeyi. 100'e kadar sayılar, temel çarpma-bölmeye giriş, kısa paragraf okuduğunu anlama. Somut, destekleyici ve sade dil kullan.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "okuma",
+            "anlama",
+            "yazım",
+            "noktalama",
+            "eş anlam"
+          ],
+          "themes": [
+            "Erdemler",
+            "Millî Kültürümüz",
+            "Doğa ve Evren",
+            "Sağlık ve Spor",
+            "Bilim ve Teknoloji"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "sayı",
+            "toplama",
+            "çıkarma",
+            "çarpma",
+            "bölme",
+            "saat",
+            "para",
+            "geometri"
+          ],
+          "themes": [
+            "Sayılar ve Nicelikler (100'e kadar)",
+            "Toplama-Çıkarma ve Çarpma-Bölmeye Giriş",
+            "Geometrik Şekiller ve Örüntüler",
+            "Uzunluk, Zaman ve Para Ölçme",
+            "Veri Toplama"
+          ]
+        },
+        "hayat_bilgisi": {
+          "name": "Hayat Bilgisi",
+          "keywords": [
+            "hayat bilgisi",
+            "okul",
+            "aile",
+            "trafik",
+            "mevsim",
+            "ülkemiz"
+          ],
+          "themes": [
+            "Okulumuzda Hayat",
+            "Evimizde Hayat",
+            "Sağlıklı ve Güvenli Hayat",
+            "Ülkemizde Hayat",
+            "Doğada Hayat"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "kelime",
+            "renk",
+            "hayvan"
+          ],
+          "themes": [
+            "Words & Friends",
+            "In the Classroom",
+            "Numbers & Colors",
+            "Body Parts",
+            "Pets & Fruits"
+          ]
+        }
+      }
+    },
+    "3": {
+      "level": "İlkokul",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "8-9 yaş düzeyi. 3 basamaklı sayılar, temel kesirler, gözleme dayalı basit fen olayları. Formül ezberi yerine günlük yaşam ilişkisi kur.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "parça",
+            "metin",
+            "sözcük",
+            "atasözü",
+            "noktalama"
+          ],
+          "themes": [
+            "Erdemler",
+            "Millî Mücadele ve Atatürk",
+            "Doğa ve Evren",
+            "Bilim ve Teknoloji",
+            "İletişim"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "basamak",
+            "çarpma",
+            "bölme",
+            "kesir",
+            "çevre",
+            "alan"
+          ],
+          "themes": [
+            "Üç Basamaklı Doğal Sayılar",
+            "Dört İşlem Problemleri",
+            "Kesirlere Giriş",
+            "Geometrik Cisimler ve Çevre Ölçme",
+            "Veri ve Tablo"
+          ]
+        },
+        "fen_bilimleri": {
+          "name": "Fen Bilimleri",
+          "keywords": [
+            "fen",
+            "gezegen",
+            "duyu",
+            "kuvvet",
+            "madde",
+            "ışık",
+            "ses",
+            "canlı",
+            "elektrik"
+          ],
+          "themes": [
+            "1. BİLİMSEL KEŞİF YOLCULUĞU",
+            "2. CANLILAR DÜNYASINA YOLCULUK",
+            "3. YER BİLİMCİLER İŞ BAŞINDA",
+            "4. MADDEYİ TANIYALIM, KARIŞTIRIP AYIRALIM",
+            "5. HAREKETİ KEŞFEDİYORUM",
+            "6. YAŞAMIMIZI KOLAYLAŞTIRAN ELEKTRİK",
+            "7. TOPRAĞI TANIYORUM, TARIMI KEŞFEDİYORUM",
+            "8. CANLILARIN YAŞAM ALANLARINA YOLCULUK"
+          ],
+          "outcomes": [
+            "FB.3.1.1: Bilimsel bilgiye ulaşma yollarını sorgulayabilme",
+            "FB.3.1.2: Bilim insanlarının özelliklerini genelleyebilme",
+            "FB.3.2.1: Canlıları; mikroskopla görülebilen canlılar, mantarlar, bitkiler ve hayvanlar olarak sınıflandırabilme",
+            "FB.3.2.2: Canlıların çevrelerini farklı yollarla algılamaları konusunda bilimsel çıkarım yapabilme",
+            "FB.3.2.3: Canlıların yaşam döngülerini açıklamada tümevarımsal akıl yürütebilme",
+            "FB.3.3.1: Kayaçlar, madenler ve mineraller ile ilgili tümdengelimsel akıl yürütebilme",
+            "FB.3.3.2: Fosil oluşumu ile ilgili bilgileri sentezleyebilme",
+            "FB.3.4.1: Çevresindeki maddeleri hâllerine göre sınıflandırabilme",
+            "FB.3.4.2: Günlük yaşamda karşılaştığı karışımların ayrılmasında kullanılabilecek uygun yöntemleri kullanarak deney yapabilme",
+            "FB.3.4.3: Atıkların ayrıştırılmasına ilişkin problem çözebilme",
+            "FB.3.5.1: Varlıkların hareket durumlarını gözleme dayalı tahmin edebilme",
+            "FB.3.5.2: Kuvvetin varlıklar üzerindeki etkilerini bilimsel gözleme dayalı tahmin edebilme"
+          ]
+        },
+        "hayat_bilgisi": {
+          "name": "Hayat Bilgisi",
+          "keywords": [
+            "hayat bilgisi",
+            "komşu",
+            "tasarruf",
+            "doğa",
+            "yönetim"
+          ],
+          "themes": [
+            "Okulumuzda ve Evimizde Hayat",
+            "Sağlıklı ve Güvenli Hayat",
+            "Ülkemizde Hayat",
+            "Doğada Hayat"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "family",
+            "weather",
+            "animals"
+          ],
+          "themes": [
+            "Greeting",
+            "My Family",
+            "People I Love",
+            "Feelings",
+            "Toys and Games",
+            "My House",
+            "Weather",
+            "Nature"
+          ]
+        }
+      }
+    },
+    "4": {
+      "level": "İlkokul",
+      "program": "MEB Öğretim Programı (2026-2027 Geçiş Sınıfı)",
+      "pedagogy": "9-10 yaş düzeyi. 4-6 basamaklı sayılar, kesirlerle toplama-çıkarma, temel sosyal bilgiler ve deneysel fen. Denklem (x) kullanma.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "anlam",
+            "paragraf",
+            "yazım",
+            "dil bilgisi"
+          ],
+          "themes": [
+            "Okuduğunu Anlama",
+            "Sözcükte ve Cümlede Anlam",
+            "Yazım Kuralları ve Noktalama",
+            "Metin Türleri"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "doğal sayı",
+            "kesir",
+            "açı",
+            "simetri",
+            "çevre",
+            "alan",
+            "grafik"
+          ],
+          "themes": [
+            "Doğal Sayılar ve Dört İşlem",
+            "Kesirler ve İşlemler",
+            "Zaman ve Veri Ölçme",
+            "Geometrik Cisimler, Açılar ve Simetri",
+            "Çevre ve Alan Ölçme"
+          ]
+        },
+        "fen_bilimleri": {
+          "name": "Fen Bilimleri",
+          "keywords": [
+            "fen",
+            "yer kabuğu",
+            "besin",
+            "kuvvet",
+            "mıknatıs",
+            "madde",
+            "aydınlatma",
+            "elektrik"
+          ],
+          "themes": [
+            "1. BİLİME YOLCULUK",
+            "2. SAĞLIKLI BESLENİYORUM",
+            "3. DÜNYAMIZI KEŞFEDELİM",
+            "4. MADDENİN DEĞİŞİMİ",
+            "5. MIKNATISI KEŞFEDİYORUM",
+            "6. ELEKTRİK VE ENERJİ KAYNAKLARI",
+            "7. IŞIĞI TANIYALIM",
+            "8. SÜRDÜRÜLEBİLİR YAŞAM ALANLARI"
+          ],
+          "outcomes": [
+            "FB.4.1.1: Bilimin özellikleri ile ilgili deneyimlerini yansıtabilme",
+            "FB.4.1.2: Bilgi kaynağının güvenilirliğini sorgulayabilme",
+            "FB.4.2.1: Besin içeriklerini ayırt etmek için deney yapabilme",
+            "FB.4.2.2: Besinlerde vitamin ve/veya mineral bulunması durumunu genelleyebilme",
+            "FB.4.2.3: Besinlerin işlevleri ile ilgili hipotez oluşturabilme",
+            "FB.4.3.1: Dünya’nın şekli ile ilgili bilimsel gözleme dayalı tahmin yapabilme",
+            "FB.4.3.2: Dünya’nın yapısıyla ilgili bilimsel model oluşturabilme",
+            "FB.4.3.3: Dünya’nın hareketlerini gözlemlerine dayanarak tahmin edebilme",
+            "FB.4.4.1: Maddelerin hâl değişimine yönelik bilimsel çıkarım yapabilme",
+            "FB.4.4.2: Maddelerin ısı etkisiyle değişimine yönelik deney yapabilme",
+            "FB.4.5.1: Mıknatısın kutupları ve birbirleriyle etkileşimleri ile ilgili tümevarımsal akıl yürütebilme",
+            "FB.4.5.2: Mıknatısın etki ettiği maddelere ilişkin bilimsel gözleme dayalı tahmin yapabilme"
+          ]
+        },
+        "sosyal_bilgiler": {
+          "name": "Sosyal Bilgiler",
+          "keywords": [
+            "sosyal",
+            "kimlik",
+            "kültür",
+            "yön",
+            "kroki",
+            "hava durumu",
+            "üretim",
+            "tüketim"
+          ],
+          "themes": [
+            "2. EVİMİZ DÜNYA",
+            "3. ORTAK MİRASIMIZ",
+            "4. YAŞAYAN DEMOKRASİMİZ",
+            "5. HAYATIMIZDAKİ EKONOMİ",
+            "6. TEKNOLOJİ VE SOSYAL BİLİMLER",
+            "1. BİRLİKTE YAŞAMAK"
+          ],
+          "outcomes": [
+            "SB.4.1.1: Sosyal bilgiler dersinin hayatına sunacağı katkıları yorumlayabilme",
+            "SB.4.1.2: Bireysel özelliklere saygı duymayı hayatına yansıtabilme",
+            "SB.4.1.3: Toplumsal birliği sürdürmeye yönelik fikir üretebilme",
+            "SB.4.2.2: Yakın çevresinden hareketle doğa ve insan ilişkisini çözümleyebilme",
+            "SB.4.2.3: Afetlerin etkilerini azaltma konusunda yapılabileceklere ilişkin oluşturduğu ürünü paylaşabilme",
+            "SB.4.3.2: Aile tarihine ilişkin oluşturduğu ürünü paylaşabilme",
+            "SB.4.3.3: Yakın çevresindeki ortak miras ögelerini tanımanın önemini yorumlayabilme",
+            "SB.4.4.1: Millî Mücadele Dönemi’nde Mustafa Kemal Atatürk’ün ve Türk milletinin yaptığı fedakârlıkları yorumlayabilme",
+            "SB.4.4.2: Cumhuriyetin getirdiği değişimlerin hayatımıza katkılarını yorumlayabilme",
+            "SB.4.4.3: Okulda karar alma ve demokratik katılım süreçlerine ilişkin fikir üretebilme",
+            "SB.4.5.2: İstek ve ihtiyaçları arasındaki bilinçli seçimleri hayatına yansıtabilme",
+            "SB.4.5.3: Bir ürünün üretim, dağıtım ve tüketim süreçlerini çözümleyebilme"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi",
+          "keywords": [
+            "din",
+            "ahlak",
+            "dua",
+            "islam",
+            "peygamber"
+          ],
+          "themes": [
+            "Günlük Hayattaki Dini İfadeler",
+            "İslam'ı Tanıyalım",
+            "Güzel Ahlak",
+            "Hz. Muhammed'i Tanıyalım",
+            "Din ve Temizlik"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "jobs",
+            "clothes",
+            "food"
+          ],
+          "themes": [
+            "Classroom Rules",
+            "Nationality",
+            "Cartoon Characters",
+            "Free Time",
+            "My Day",
+            "Fun with Science",
+            "Jobs",
+            "My Clothes",
+            "Food and Drinks"
+          ]
+        }
+      }
+    },
+    "5": {
+      "level": "Ortaokul",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "10-11 yaş düzeyi. Maarif Modeli beceri ve bağlam temelli yaklaşım; günlük hayat problemleri, akıl yürütme ve veri yorumlama ön planda. İleri cebir/denklem kullanma.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "anlam",
+            "paragraf",
+            "metin",
+            "kök",
+            "ek"
+          ],
+          "themes": [
+            "1. OYUN DÜNYASI",
+            "2. ATATÜRK’Ü TANIMAK",
+            "3. DUYGULARIMI TANIYORUM",
+            "4. GELENEKLERİMİZ",
+            "5. İLETİŞİM VE SOSYAL İLİŞKİLER",
+            "6. SAĞLIKLI YAŞIYORUM"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "geometri",
+            "açı",
+            "çokgen",
+            "sayı",
+            "kesir",
+            "ondalık",
+            "yüzde",
+            "alan",
+            "veri"
+          ],
+          "themes": [
+            "1. SAYILAR VE NİCELİKLER (1)",
+            "1. SAYILAR VE NİCELİKLER (2)",
+            "2. İŞLEMLERLE CEBİRSEL DÜŞÜNME",
+            "3. GEOMETRİK ŞEKİLLER",
+            "4. GEOMETRİK NİCELİKLER",
+            "5. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "6. VERİDEN OLASILIĞA"
+          ],
+          "outcomes": [
+            "MAT.5.1.1: Altı basamaklı sayıları okuma ve yazmayı daha çok basamaklı sayılara genelleyebilme",
+            "MAT.5.1.2: Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+            "MAT.5.1.4: Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme",
+            "MAT.5.1.3: Denk kesir kavramına ilişkin ön bilgileri temel alınarak, denk kesirlerin elde edilmesine yönelik çalışmalara",
+            "MAT.5.2.2: Karşılaştığı günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlayabilme",
+            "MAT.5.2.3: Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapabilme",
+            "MAT.5.2.4: Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme",
+            "MAT.5.3.2: Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+            "MAT.5.3.3: Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
+            "MAT.5.3.4: Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
+            "MAT.5.3.5: Çokgenleri düzlemde ardışık olarak kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlayabilme",
+            "MAT.5.3.6: Çokgenlerin özellikleri ile ilgili edindiği deneyimleri yansıtabilme"
+          ]
+        },
+        "fen_bilimleri": {
+          "name": "Fen Bilimleri",
+          "keywords": [
+            "fen",
+            "gökyüzü",
+            "güneş",
+            "ay",
+            "kuvvet",
+            "sürtünme",
+            "canlı",
+            "ışık",
+            "madde",
+            "ısı",
+            "elektrik"
+          ],
+          "themes": [
+            "1. GÖKYÜZÜNDEKİ KOMŞULARIMIZ VE BİZ",
+            "2. KUVVETİ TANIYALIM",
+            "3. CANLILARIN YAPISINA YOLCULUK",
+            "4. IŞIĞIN DÜNYASI",
+            "5. MADDENİN DOĞASI",
+            "6. YAŞAMIMIZDAKİ ELEKTRİK",
+            "7. SÜRDÜRÜLEBİLİR YAŞAM VE GERİ DÖNÜŞÜM"
+          ],
+          "outcomes": [
+            "FB.5.1.1: Ders Kodu Sınıf Düzeyi Ünite Numarası Öğrenme Çıktısı",
+            "FB.5.1.2: Ay’ın özellikleri, dönme ve dolanma hareketleri ile ilgili bilimsel çıkarım yapabilme",
+            "FB.5.1.3: Ay’ın evrelerini temsil eden bilimsel model oluşturabilme",
+            "FB.5.1.4: Güneş, Dünya ve Ay’ın birbirlerine göre hareketlerini ve hacimsel büyüklüklerini temsil eden bilimsel model oluşturabilme",
+            "FB.5.2.1: Kuvveti büyüklüğü ile operasyonel tanımlayabilme",
+            "FB.5.2.2: Basit araç gereçle bilimsel bir dinamometre modeli oluşturabilme",
+            "FB.5.2.3: Kütle ve ağırlık kavramlarını karşılaştırabilme",
+            "FB.5.2.4: Sürtünme kuvvetinin çeşitli ortamlardaki etkilerine yönelik tümevarımsal akıl yürütebilme",
+            "FB.5.3.1: Bitki ve hayvan hücrelerini temel kısımları ve özellikleri açısından karşılaştırabilme",
+            "FB.5.3.2: Hücre-doku-organ-sistem-organizma kavramlarını yapılandırabilme",
+            "FB.5.3.3: Destek ve hareket sistemine ait yapıları sınıflandırabilme",
+            "FB.5.3.4: Destek ve hareket sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+          ]
+        },
+        "sosyal_bilgiler": {
+          "name": "Sosyal Bilgiler",
+          "keywords": [
+            "sosyal",
+            "hak",
+            "sorumluluk",
+            "tarih",
+            "coğrafya",
+            "anadolu",
+            "ekonomi",
+            "demokrasi"
+          ],
+          "themes": [
+            "2. EVİMİZ DÜNYA",
+            "3. ORTAK MİRASIMIZ",
+            "4. YAŞAYAN DEMOKRASİMİZ",
+            "5. HAYATIMIZDAKİ EKONOMİ",
+            "6. TEKNOLOJİ VE SOSYAL BİLİMLER",
+            "1. BİRLİKTE YAŞAMAK"
+          ],
+          "outcomes": [
+            "SB.5.1.2: Kültürel özelliklere saygı duymanın birlikte yaşamaya etkisini yorumlayabilme",
+            "SB.5.1.3: Toplumsal birliği sürdürmeye yönelik yardımlaşma ve dayanışma faaliyetlerine katkı sağlayabilme",
+            "SB.5.2.2: Yaşadığı ilde doğal ve beşerî çevredeki değişimi neden ve sonuçlarıyla yorumlayabilme",
+            "SB.5.2.3: Yaşadığı ilde meydana gelebilecek afetlerin etkilerini azaltmaya yönelik farkındalık etkinliği fikrini eyleme dönüştürebilme",
+            "SB.5.2.4: Ülkemize kara sınırı olan komşu devletler hakkında bilgi toplayabilme",
+            "SB.5.3.2: Anadolu’da ilk yerleşimleri kuran toplumların sosyal hayatlarına yönelik bakış açısı geliştirebilme",
+            "SB.5.3.3: Mezopotamya ve Anadolu medeniyetlerinin ortak mirasa katkılarını karşılaştırabilme",
+            "SB.5.4.2: Toplum düzenine etkisi bakımından etkin vatandaş olmanın önemine yönelik çıkarımda bulunabilme",
+            "SB.5.4.3: Temel insan hak ve sorumluluklarının önemini sorgulayabilme",
+            "SB.5.4.4: Bir ihtiyaç hâlinde veya sorun karşısında başvuru yapılabilecek kurumlar hakkında bilgi toplayabilme",
+            "SB.5.5.2: İhtiyaç ve isteklerini karşılamak için gerekli bütçe kaynaklarını yönetebilme",
+            "SB.5.5.3: Yaşadığı ildeki ekonomik faaliyetleri özetleyebilme"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi",
+          "keywords": [
+            "din",
+            "allah",
+            "namaz",
+            "kuran",
+            "peygamber",
+            "ahlak"
+          ],
+          "themes": [
+            "Allah İnancı",
+            "Namaz",
+            "Kur'an-ı Kerim",
+            "Peygamber Kıssaları",
+            "Mimarimizde Dini Motifler"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "school",
+            "town",
+            "hobbies",
+            "health"
+          ],
+          "themes": [
+            "Hello",
+            "My Town",
+            "Games and Hobbies",
+            "My Daily Routine",
+            "Health",
+            "Movies",
+            "Party Time",
+            "Fitness",
+            "Animal Shelter"
+          ]
+        }
+      }
+    },
+    "6": {
+      "level": "Ortaokul",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "11-12 yaş düzeyi. Maarif Modeli süreç bileşenleri ve beceri temelli soru yapısı. Oran, cebirsel ifadeler, sistemler ve enerji dönüşümleri günlük hayatla ilişkilendirilir.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "isim",
+            "sıfat",
+            "zamir",
+            "edat",
+            "paragraf",
+            "anlam"
+          ],
+          "themes": [
+            "1. DİLİMİZİN ZENGİNLİĞİ",
+            "2. BAĞIMSIZLIK YOLU",
+            "3. FARKLI DÜNYALAR",
+            "4. İLETİŞİM VE SOSYAL İLİŞKİLER",
+            "5. BİLİM VE TEKNOLOJİ",
+            "6. LİDER RUHLAR"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "çarpan",
+            "kat",
+            "bölünebilme",
+            "kesir",
+            "ondalık",
+            "oran",
+            "cebirsel",
+            "açı",
+            "alan",
+            "veri"
+          ],
+          "themes": [
+            "1. SAYILAR VE NİCELİKLER (1)",
+            "1. SAYILAR VE NİCELİKLER (2)",
+            "2. İŞLEMLERLE CEBİRSEL DÜŞÜNME VE DEĞİŞİMLER",
+            "3. GEOMETRİK ŞEKİLLER",
+            "4. GEOMETRİK NİCELİKLER",
+            "5. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "6. VERİDEN OLASILIĞA"
+          ],
+          "outcomes": [
+            "MAT.6.1.2: Bir doğal sayının 2, 3, 4, 5, 6, 9 ve 10 ile tam bölünebilme kriterlerine ilişkin çıkarım yapabilme",
+            "MAT.6.1.3: Bir doğal sayının asal olma durumunu ve asal çarpanlarını çözümleyebilme",
+            "MAT.6.1.4: Günlük hayat problemleri ya da matematiksel durumlar üzerinden ortak kat ve ortak böleni yorumlayabilme",
+            "MAT.6.1.6: Kesir ve bölme işlemi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+            "MAT.6.1.7: Gerçek yaşam durumlarında karşılaşılan kesir, ondalık ve yüzde gösterimleri ile ilgili dört işlem gerektiren problemleri çözebilme",
+            "MAT.6.1.8: Karşılaştığı günlük hayat ya da matematiksel durumlarda standart uzunluk ölçme birimlerini değerlendirebilme",
+            "MAT.6.2.2: Sayı ve şekil örüntülerini yorumlayabilme",
+            "MAT.6.2.3: Cebirsel ifadeler içeren durumlardaki algoritmaları yorumlayabilme",
+            "MAT.6.3.2: Matematiksel araç ve teknolojiden yararlanarak iki paralel doğrunun iki kesenle oluşturduğu şekillerin özelliklerine dair çıkarım yapabilme",
+            "MAT.6.3.3: Matematiksel araç ve teknolojiden yararlanarak birbirlerini ortalayan doğru parçalarını köşegen kabul eden dörtgenlere yönelik çıkarım yapabilme",
+            "MAT.6.3.4: Üçgen, yamuk, paralelkenar, eşkenar dörtgen, dikdörtgen ve karenin açıları ile ilgili problemleri çözebilme",
+            "MAT.6.4.1: Uzunluk ve alan ölçme birimleri arasındaki ilişkilerle ilgili analojik akıl yürütebilme"
+          ]
+        },
+        "fen_bilimleri": {
+          "name": "Fen Bilimleri",
+          "keywords": [
+            "fen",
+            "güneş sistemi",
+            "tutulma",
+            "kuvvet",
+            "hız",
+            "sistemler",
+            "ışık",
+            "madde",
+            "ısı",
+            "elektrik"
+          ],
+          "themes": [
+            "1. GÜNEŞ SİSTEMİ VE TUTULMALAR",
+            "2. KUVVETİN ETKİSİNDE HAREKET",
+            "3. CANLILARDA SİSTEMLER",
+            "4. IŞIĞIN YANSIMASI VE RENKLER",
+            "5. MADDENİN AYIRT EDİCİ ÖZELLİKLERİ",
+            "6. ELEKTRİĞİN İLETİMİ VE DİRENÇ",
+            "7. SÜRDÜRÜLEBİLİR YAŞAM VE ETKİLEŞİM"
+          ],
+          "outcomes": [
+            "FB.6.1.1: Güneş sistemindeki gezegenleri niteliklerine göre sınıflandırabilme",
+            "FB.6.1.2: Güneş sistemi ile ilgili bilimsel model oluşturabilme",
+            "FB.6.1.3: Güneş ve Ay tutulması ile ilgili bilimsel çıkarım yapabilme",
+            "FB.6.1.4: Güneş ve Ay tutulması ile ilgili bilimsel model oluşturabilme",
+            "FB.6.2.1: Bir cisme etki eden aynı doğrultudaki kuvvetler arasındaki ilişkileri açıklayarak bileşke kuvveti yapılandırabilme",
+            "FB.6.2.2: Dengelenmiş ve dengelenmemiş kuvvetlerin etkisi altındaki bir cismin hareketine yönelik deney yapabilme",
+            "FB.6.2.3: Sürat ve hız kavramlarını karşılaştırabilme",
+            "FB.6.3.1: Eşeyli ve eşeysiz üremeyi karşılaştırabilme",
+            "FB.6.3.2: Bitkilerde üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+            "FB.6.3.3: Tohumun çimlenmesine etki eden faktörlere ilişkin hipotez oluşturabilme",
+            "FB.6.3.4: Hayvanlarda üreme, büyüme ve gelişme hakkında bilimsel çıkarım yapabilme",
+            "FB.6.3.5: İnsanda üremeyi sağlayan yapı ve organlar arasındaki ilişkileri çözümleyebilme"
+          ]
+        },
+        "sosyal_bilgiler": {
+          "name": "Sosyal Bilgiler",
+          "keywords": [
+            "sosyal",
+            "türkistan",
+            "selçuklu",
+            "iklim",
+            "coğrafya",
+            "ekonomi",
+            "yönetim"
+          ],
+          "themes": [
+            "2. EVİMİZ DÜNYA",
+            "3. ORTAK MİRASIMIZ",
+            "4. YAŞAYAN DEMOKRASİMİZ",
+            "5. HAYATIMIZDAKİ EKONOMİ",
+            "6. TEKNOLOJİ VE SOSYAL BİLİMLER",
+            "1. BİRLİKTE YAŞAMAK"
+          ],
+          "outcomes": [
+            "SB.6.1.2: Kültürel bağlarımızın ve millî değerlerimizin toplumsal birliğe etkisini yorumlayabilme",
+            "SB.6.1.3: Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
+            "SB.6.2.2: Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
+            "SB.6.2.3: Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
+            "SB.6.3.2: VII-XIII. yüzyıllar arasında İslam medeniyetinin eğitim, bilim, hukuk, kültür, sanat ve mimari alanlarında insanlığın ortak mirasına katkılarına dair akıl yürütebilme",
+            "SB.6.3.3: İslamiyet’in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilme",
+            "SB.6.3.4: XI-XIII. yüzyıllar arasında meydana gelen siyasi faaliyetler ve askerî mücadelelerin Anadolu’nun Türkleşmesi ve İslamlaşmasına etkisini özetleyebilme",
+            "SB.6.4.2: Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme",
+            "SB.6.4.3: Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme",
+            "SB.6.5.2: Ekonomik faaliyetler ve meslekler arasındaki ilişki hakkında kanıta dayalı öngörüde bulunabilme",
+            "SB.6.5.3: Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme",
+            "SB.6.6.1: Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi",
+          "keywords": [
+            "din",
+            "peygamber",
+            "vahiy",
+            "namaz",
+            "zararlı alışkanlık",
+            "islam"
+          ],
+          "themes": [
+            "Peygamber ve İlahi Kitap İnancı",
+            "Ramazan ve Oruç",
+            "Ahlaki Davranışlar",
+            "Peygamberliğinden Önce Hz. Muhammed",
+            "Kültürümüzdeki Dini Motifler"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "life",
+            "food",
+            "downtown",
+            "weather",
+            "holidays"
+          ],
+          "themes": [
+            "Life",
+            "Yummy Breakfast",
+            "Downtown",
+            "Weather and Emotions",
+            "At the Fair",
+            "Occupations",
+            "Holidays",
+            "Bookworms",
+            "Saving the Planet",
+            "Democracy"
+          ]
+        }
+      }
+    },
+    "7": {
+      "level": "Ortaokul",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "12-13 yaş düzeyi. Maarif Modeli ile tam sayılar, rasyonel sayılar, eşitlik-denklem, oran-orantı, yüzde, hücre-mitoz-mayoz, kuvvet-enerji ve Osmanlı tarihi bağlam temelli işlenir.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "fiil",
+            "ek fiil",
+            "zarf",
+            "anlatım bozukluğu",
+            "paragraf"
+          ],
+          "themes": [
+            "1. HAYAT BOYU GELİŞİM",
+            "2. BİR HİLAL UĞRUNA",
+            "3. İLETİŞİM VE SOSYAL İLİŞKİLER",
+            "4. TÜRK SANATI",
+            "5. OKUMA KÜLTÜRÜ",
+            "6. HAK VE SORUMLULUKLAR"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "tam sayı",
+            "rasyonel",
+            "denklem",
+            "oran",
+            "orantı",
+            "yüzde",
+            "çokgen",
+            "çember",
+            "veri"
+          ],
+          "themes": [
+            "1. SAYILAR VE NİCELİKLER (1)",
+            "1. SAYILAR VE NİCELİKLER (2)",
+            "2. İŞLEMLERLE CEBİRSEL DÜŞÜNME VE DEĞİŞİMLER",
+            "3. DÖNÜŞÜM",
+            "4. GEOMETRİK NİCELİKLER (1)",
+            "4. GEOMETRİK NİCELİKLER (2)",
+            "5. GEOMETRİK ŞEKİLLER",
+            "6. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "7. VERİDEN OLASILIĞA"
+          ],
+          "outcomes": [
+            "MAT.7.1.1: Gerçek yaşam ya da matematiksel durumlarda doğal sayı, tam sayı ve rasyonel sayıları yorumlayabilme",
+            "MAT.7.1.2: Gerçek yaşam durumlarında rasyonel sayıların ondalık gösterimlerini yansıtabilme",
+            "MAT.7.1.3: Rasyonel sayıların karşılaştırma ve sıralama ilişkilerini yorumlayabilme",
+            "MAT.7.1.4: Rasyonel sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+            "MAT.7.1.5: Gerçek yaşam durumları üzerinden oran ilişkileri hakkında muhakeme yapabilme",
+            "MAT.7.1.6: Gerçek yaşam durumları üzerinden orantılı durumları yorumlayabilme",
+            "MAT.7.1.7: Gerçek yaşam durumları üzerinden doğru orantılı durumlara ilişkin problemleri çözebilme",
+            "MAT.7.2.1: Gerçek yaşam durumları ya da matematiksel durumlar üzerinden cebirsel ifadelerle toplama, çıkarma ve bir rasyonel sayıyla çarpma işlemlerini yorumlayabilme",
+            "MAT.7.2.2: Birinci dereceden bir bilinmeyenli denklem ve birinci dereceden bir bilinmeyenli eşitsizlik içeren gerçek yaşam problemlerini çözebilme",
+            "MAT.7.2.3: Sayılar ve özelliklerini içeren ispatlara ilişkin matematiksel muhakeme yapabilme",
+            "MAT.7.2.4: Temel aritmetik ve cebirsel ifadelerle işlem içeren durumlardaki süreci algoritma ifade yöntemlerini kullanarak yapılandırabilme",
+            "MAT.7.3.1: Şekillerin yansıma dönüşümü altındaki görüntülerinin oluşturulmasına dair çıkarım yapabilme"
+          ]
+        },
+        "fen_bilimleri": {
+          "name": "Fen Bilimleri",
+          "keywords": [
+            "fen",
+            "uzay",
+            "hücre",
+            "mitoz",
+            "mayoz",
+            "kuvvet",
+            "enerji",
+            "atom",
+            "karışım",
+            "ışık",
+            "ayna",
+            "mercek",
+            "elektrik"
+          ],
+          "themes": [
+            "1. GÖKYÜZÜNDEKİ",
+            "1. UZAY ÇAĞI",
+            "2. KUVVET VE ENERJİYİ KEŞFEDELİM",
+            "3. VÜCUDUMUZDAKİ SİSTEMLER",
+            "4. IŞIĞIN KIRILMASI VE MERCEKLER",
+            "5. MADDENİN DOĞASINA YOLCULUK",
+            "6. ELEKTRİKLENME",
+            "7. SÜRDÜRÜLEBİLİR YAŞAM VE ENERJİ"
+          ],
+          "outcomes": [
+            "FB.7.1.1: Uzay araştırmaları için geliştirilen teknolojileri karşılaştırabilme",
+            "FB.7.1.2: Uzay gözlem araçları ile ilgili bilimsel model oluşturabilme",
+            "FB.7.1.3: Uzay araştırmalarının yol açabileceği problemleri çözebilme",
+            "FB.7.1.4: Yıldızların yaşamını açıklayarak yapılandırabilme",
+            "FB.7.1.5: Yıldız, galaksi ve evren kavramlarını açıklayarak yapılandırabilme",
+            "FB.7.2.1: Fiziksel anlamda yapılan işin bağlı olduğu faktörlere ilişkin bilimsel çıkarım yapabilme",
+            "FB.7.2.2: Enerji çeşitlerinden kinetik ve potansiyel enerjiyi karşılaştırabilme",
+            "FB.7.2.3: Enerji dönüşümünden hareketle enerjinin korunduğuna yönelik tümevarımsal akıl yürütebilme",
+            "FB.7.3.1: Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+            "FB.7.3.2: Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+            "FB.7.3.3: Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+            "FB.7.3.4: Kan bağışının toplumsal dayanışma açısından önemini tartışabilme"
+          ]
+        },
+        "sosyal_bilgiler": {
+          "name": "Sosyal Bilgiler",
+          "keywords": [
+            "sosyal",
+            "osmanlı",
+            "nüfus",
+            "iletişim",
+            "bilim tarihi",
+            "ekonomi",
+            "demokrasi"
+          ],
+          "themes": [
+            "1. BİRLİKTE YAŞAMAK",
+            "2. EVİMİZ DÜNYA",
+            "3. ORTAK MİRASIMIZ",
+            "4. YAŞAYAN DEMOKRASİMİZ",
+            "5. HAYATIMIZDAKİ EKONOMİ",
+            "6. TEKNOLOJİ VE SOSYAL BİLİMLER"
+          ],
+          "outcomes": [
+            "SB.7.1.2: Özel gereksinimli bireyler için fırsat eşitliğini sürdürmeye yönelik fikir üretebilme",
+            "SB.7.1.3: Türk toplumunun millî meseleler karşısında gösterdiği tutum ve davranışlara ilişkin çıkarım yapabilme",
+            "SB.7.2.1: Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme",
+            "SB.7.2.2: Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme",
+            "SB.7.3.2: Değişen dünya dengeleri karşısında Osmanlı Devleti’nin uyguladığı yenilikleri neden ve sonuçlarıyla yorumlayabilme",
+            "SB.7.3.3: Osmanlı kültür ve medeniyet unsurlarına ilişkin oluşturduğu ürünü paylaşabilme",
+            "SB.7.4.2: Türkiye Cumhuriyeti Devleti’nin yönetim yapısını çözümleyebilme",
+            "SB.7.4.3: Ülkemizdeki demokrasinin gelişimini, demokrasinin temel ilkeleri açısından yorumlayabilme",
+            "SB.7.4.4: Demokrasinin uygulama sürecinde karşılaşılan sorunları özetleyebilme",
+            "SB.7.5.1: Millî kalkınma hamlelerini neden ve sonuçlarıyla yorumlayabilme",
+            "SB.7.5.2: Ekonomik gelişmişlik ile üretim, dağıtım ve tüketim döngüsü arasındaki ilişkiyi çözümleyebilme",
+            "SB.7.6.2: Örnek metinler üzerinden sosyal bilimlerin çalışma alanlarına dair genelleme yapabilme"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi",
+          "keywords": [
+            "din",
+            "melek",
+            "ahiret",
+            "hac",
+            "kurban",
+            "ahlak",
+            "tasavvuf"
+          ],
+          "themes": [
+            "Melek ve Ahiret İnancı",
+            "Hac ve Kurban",
+            "Ahlaki Tutum ve Davranışlar",
+            "Allah'ın Kulu ve Elçisi Hz. Muhammed",
+            "İslam Düşüncesinde Yorumlar"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "appearance",
+            "sports",
+            "biographies",
+            "environment"
+          ],
+          "themes": [
+            "Appearance and Personality",
+            "Sports",
+            "Biographies",
+            "Wild Animals",
+            "Television",
+            "Celebrations",
+            "Dreams",
+            "Public Buildings",
+            "Environment",
+            "Planets"
+          ]
+        }
+      }
+    },
+    "8": {
+      "level": "Ortaokul (LGS)",
+      "program": "MEB Öğretim Programı — LGS (2026-2027 Geçiş Sınıfı)",
+      "pedagogy": "13-14 yaş LGS düzeyi. Yeni nesil beceri temelli, tablo/grafik/şekil yorumlamalı, çok adımlı muhakeme soruları üret. Lise düzeyi türev/trigonometri kullanma.",
+      "subjects": {
+        "turkce": {
+          "name": "Türkçe (LGS)",
+          "keywords": [
+            "türkçe",
+            "turkce",
+            "fiilimsi",
+            "cümle ögeleri",
+            "çatı",
+            "paragraf",
+            "sözel mantık",
+            "lgs"
+          ],
+          "themes": [
+            "1. İLETİŞİM VE SOSYAL İLİŞKİLER",
+            "2. VATAN SEVGİSİ",
+            "3. DOĞA VE İNSAN",
+            "4. TÜRK HİKÂYE GELENEĞİ VE DESTANLARI",
+            "5. SANAT VE ESTETİK",
+            "6. AKADEMİK DÜŞÜNME DÜNYASI"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik (LGS)",
+          "keywords": [
+            "matematik",
+            "çarpan",
+            "ebob",
+            "ekok",
+            "üslü",
+            "kareköklü",
+            "olasılık",
+            "cebirsel",
+            "eğim",
+            "eşitsizlik",
+            "üçgen",
+            "pisagor",
+            "lgs"
+          ],
+          "themes": [
+            "1. SAYILAR VE NİCELİKLER (1)",
+            "1. SAYILAR VE NİCELİKLER",
+            "2. CEBİRSEL DÜŞÜNME VE DEĞİŞİMLER",
+            "3. GEOMETRİK ŞEKİLLER",
+            "4. GEOMETRİK NİCELİKLER",
+            "5. DÖNÜŞÜM",
+            "6. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "7. VERİDEN OLASILIĞA"
+          ],
+          "outcomes": [
+            "MAT.8.1.1: Farklı bağlamlardaki üslü ifadelere, özelliklerine ve üslü ifadelerle yapılan işlemlere ilişkin çıkarım yapabilme",
+            "MAT.8.1.2: Karşılaştığı problem durumlarında kareköklü ifadeler ile ilgili muhakeme yapabilme",
+            "MAT.8.1.3: Sayıların rasyonel ya da irrasyonelliğini değerlendirebilme",
+            "MAT.8.1.4: Gerçek sayıları ve aralıklarını sayı doğrusunda yorumlayabilme",
+            "MAT.8.2.1: Gerçek yaşam durumları üzerinden dik koordinat sistemini çözümleyebilme",
+            "MAT.8.2.2: Gerçek yaşam durumlarındaki doğrusal ilişkileri doğrusal fonksiyonlarla temsil edebilme",
+            "MAT.8.2.3: Dik koordinat sisteminde iki doğrusal fonksiyonun birbirine göre durumuna ilişkin çıkarım yapabilme",
+            "MAT.8.2.4: Doğrusal fonksiyonlara ilişkin problemlerin çözümlerini algoritma ifade yöntemlerini kullanarak yapılandırabilme",
+            "MAT.8.3.1: Matematiksel araç ve teknoloji yardımıyla üçgenin kenarları ve açıları arasındaki ilişkiyi yorumlayabilme",
+            "MAT.8.3.2: Matematiksel araç ve teknoloji yardımıyla üçgenin kenar uzunlukları arasındaki ilişkiye yönelik çıkarım yapabilme",
+            "MAT.8.3.3: Bir üçgene eş üçgen oluşturmak için üçgenle ilgili bilinmesi yeterli olan elemanlara dair çıkarım yapabilme",
+            "MAT.8.3.4: Bir üçgene benzer üçgen oluşturmak için üçgenle ilgili bilinmesi yeterli olan elemanlara dair çıkarım yapabilme"
+          ]
+        },
+        "fen_bilimleri": {
+          "name": "Fen Bilimleri (LGS)",
+          "keywords": [
+            "fen",
+            "mevsim",
+            "iklim",
+            "dna",
+            "kalıtım",
+            "basınç",
+            "periyodik",
+            "asit",
+            "baz",
+            "basit makine",
+            "enerji",
+            "elektrik",
+            "lgs"
+          ],
+          "themes": [
+            "1. MEVSİMLER VE İKLİM",
+            "2. YAŞAMI KOLAYLAŞTIRAN KUVVET",
+            "3. YAŞAMIN GİZEMİ",
+            "4. SESİN DÜNYASI",
+            "5. PERİYODİK TABLO VE MADDENİN ETKİLEŞİMİ",
+            "6. ELEKTRİĞİN YOLCULUĞU",
+            "7. SÜRDÜRÜLEBİLİR YAŞAM VE MADDE DÖNGÜLERİ"
+          ],
+          "outcomes": [
+            "FB.8.1.1: Dünya’nın Güneş etrafındaki hareketi ve eksen eğikliğinin sonuçları ile ilgili bilimsel çıkarım yapabilme",
+            "FB.8.1.2: İklim ve hava olaylarını karşılaştırabilme",
+            "FB.8.2.1: Basit makineleri sınıflandırabilme",
+            "FB.8.2.2: Günlük yaşamda iş kolaylığı sağlayacak bilimsel model oluşturabilme",
+            "FB.8.3.1: Nükleotid, gen, DNA ve kromozom kavramları arasındaki ilişkiyi yapılandırabilme",
+            "FB.8.3.2: DNA’nın yapısını model üzerinde bilimsel olarak gözlemleyebilme",
+            "FB.8.3.3: Mitoz ve mayoz kavramları arasındaki ilişkiyi karşılaştırabilme",
+            "FB.8.3.4: Kalıtımla ilgili kavramları yapılandırabilme",
+            "FB.8.3.5: Tek karakter çaprazlamaları ile ilgili problemler çözerek sonuçlarına ilişkin bilimsel çıkarım yapabilme",
+            "FB.8.3.6: Akraba evliliklerinin genetik sonuçlarını tartışabilme",
+            "FB.8.3.7: Mutasyonla ilgili bilgi toplayabilme",
+            "FB.8.3.8: Canlıların yaşadıkları çevreye uyumlarına ilişkin bilimsel çıkarım yapabilme"
+          ]
+        },
+        "inkilap_tarihi": {
+          "name": "T.C. İnkılap Tarihi ve Atatürkçülük (LGS)",
+          "keywords": [
+            "inkılap",
+            "inkilap",
+            "atatürk",
+            "kurtuluş savaşı",
+            "lozan",
+            "cumhuriyet",
+            "mondros",
+            "sakarya",
+            "lgs",
+            "kurtulus",
+            "savas",
+            "cephe",
+            "ataturk"
+          ],
+          "themes": [
+            "Bir Kahraman Doğuyor",
+            "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar",
+            "Millî Bir Destan: Ya İstiklal Ya Ölüm",
+            "Atatürkçülük ve Çağdaşlaşan Türkiye",
+            "Demokratikleşme Çabaları",
+            "Atatürk Dönemi Türk Dış Politikası",
+            "Atatürk'ün Ölümü ve Sonrası"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi (LGS)",
+          "keywords": [
+            "din",
+            "kader",
+            "kaza",
+            "zekat",
+            "sadaka",
+            "lgs"
+          ],
+          "themes": [
+            "Kader İnancı",
+            "Zekât ve Sadaka",
+            "Din ve Hayat",
+            "Hz. Muhammed'in Örnekliği",
+            "Kur'an-ı Kerim ve Özellikleri"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce (LGS)",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "friendship",
+            "teen life",
+            "kitchen",
+            "internet",
+            "science",
+            "lgs"
+          ],
+          "themes": [
+            "Friendship",
+            "Teen Life",
+            "In the Kitchen",
+            "On the Phone",
+            "The Internet",
+            "Adventures",
+            "Tourism",
+            "Chores",
+            "Science",
+            "Natural Forces"
+          ]
+        }
+      }
+    },
+    "9": {
+      "level": "Lise",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "Lise 9. sınıf Maarif Modeli. Kavramsal beceriler, bağlam temelli problem çözme ve günlük hayat uygulamaları ön planda. Kaldırılan eski alt başlıkları sorma.",
+      "subjects": {
+        "edebiyat": {
+          "name": "Türk Dili ve Edebiyatı",
+          "keywords": [
+            "edebiyat",
+            "şiir",
+            "hikaye",
+            "roman",
+            "dil",
+            "anlatım",
+            "söz sanatı"
+          ],
+          "themes": [
+            "1. SÖZÜN İNCELİĞİ",
+            "2. ANLAM ARAYIŞI",
+            "3. ANLAMIN YAPI TAŞLARI",
+            "4. DİLİN ZENGİNLİĞİ"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "sayı",
+            "gerçek sayı",
+            "üslü",
+            "köklü",
+            "nicelik",
+            "fonksiyon",
+            "geometri",
+            "üçgen",
+            "algoritma",
+            "veri"
+          ],
+          "themes": [
+            "1. SAYILAR",
+            "2. NİCELİKLER VE DEĞİŞİMLER",
+            "3. GEOMETRİK ŞEKİLLER",
+            "4. EŞLİK VE BENZERLİK",
+            "5. ALGORİTMA VE BİLİŞİM",
+            "6. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "7. VERİDEN OLASILIĞA"
+          ],
+          "outcomes": [
+            "MAT.9.1.2: Gerçek sayı aralıklarının gösteriminde ve aralıklarla ilgili işlemlerde küme sembol ve işlemlerinden yararlanabilme",
+            "MAT.9.1.3: Farklı sayı kümelerinin özellikleri hakkında muhakeme yapabilme",
+            "MAT.9.1.4: Gerçek sayıların işlem özelliklerini cebirsel olarak ifade etmede analojik akıl yürütebilme",
+            "MAT.9.2.3: Doğrusal fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problem çözebilme",
+            "MAT.9.2.2: Gerçek sayılarda m(x) = ± |ax ± b| ± c (a, b, c ∈ℝ, a ≠ 0) şeklinde tanımlı mutlak değer fonksiyonlarının nitel özelliklerini incelemek için doğrusal fonksiyonlara bağlı analojik akıl yürütebilme",
+            "MAT.9.4.2: İki üçgenin eş veya benzer olması için gerekli olan asgari koşullarla ilgili çıkarım yapabilme",
+            "MAT.9.4.3: Bir üçgenden hareketle ona benzer üçgenler oluşturma ile ilgili yansıtma yapabilme",
+            "MAT.9.4.4: Tales, Öklid ve Pisagor teoremlerini ispatlayabilme",
+            "MAT.9.4.5: Eşlik ve benzerlikle ilgili çıkarım ve teoremleri içeren problemleri çözebilme",
+            "MAT.9.5.2: Algoritmik yapılar içerisindeki mantık bağlaçlarını ve niceleyicileri çözümleyebilme",
+            "MAT.9.5.3: Mantık bağlaçları ve niceleyicilerin algoritmalarda kullanımına yönelik edindiği deneyimi farklı matematiksel görev ve problemlere yansıtabilme",
+            "MAT.9.6.2: Başkaları tarafından oluşturulan tek nicel değişkenli veri dağılımlarına ilişkin istatistiksel sonuç veya yorumları tartışabilme"
+          ]
+        },
+        "fizik": {
+          "name": "Fizik",
+          "keywords": [
+            "fizik",
+            "bilim",
+            "kariyer",
+            "kuvvet",
+            "hareket",
+            "akışkan",
+            "basınç",
+            "kaldırma",
+            "enerji",
+            "ısı",
+            "sıcaklık"
+          ],
+          "themes": [
+            "2. KUVVET VE HAREKET",
+            "1. FİZİK BİLİMİ VE KARİYER KEŞFİ",
+            "3. AKIŞKANLAR",
+            "4. ENERJİ"
+          ],
+          "outcomes": [
+            "FİZ.9.2.2: Skaler ve vektörel nicelikleri karşılaştırabilme",
+            "FİZ.9.2.1: Öğretmen SI birim sistemi ile ilgili bilgilendirme yapar. Öğrenciler SI birim sistemi hakkında farkındalık kazanır. Öğretmen soru cevap tekniği kullanarak öğrencilerin fen bilimleri, fizik, kimya",
+            "FİZ.9.1.2: Fizik biliminin alt dallarını sınıflandırabilme",
+            "FİZ.9.1.3: Fizik bilimine katkıda bulunmuş bilim insanlarının deneyimlerini yansıtabilme",
+            "FİZ.9.1.4: Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını sorgulayabilme",
+            "FİZ.9.2.3: Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme",
+            "FİZ.9.2.4: Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme",
+            "FİZ.9.2.5: Doğadaki temel kuvvetleri karşılaştırabilme",
+            "FİZ.9.2.6: Hareketin temel kavramlarının tanımlarına yönelik tümevarımsal akıl yürütebilme",
+            "FİZ.9.2.7: Hareket türlerini sınıflandırabilme",
+            "FİZ.9.3.2: Durgun sıvılarda basınca yönelik bilimsel çıkarımlarda bulunabilme",
+            "FİZ.9.3.3: Sıvılarda basıncın kullanıldığı günlük hayat örneklerine ilişkin sorgulama yapabilme"
+          ]
+        },
+        "kimya": {
+          "name": "Kimya",
+          "keywords": [
+            "kimya",
+            "atom",
+            "periyodik",
+            "etkileşim",
+            "bağ",
+            "madde",
+            "sürdürülebilirlik"
+          ],
+          "themes": [
+            "1. ETKİLEŞİM",
+            "2. ÇEŞİTLİLİK",
+            "3. SÜRDÜRÜLEBİLİRLİK"
+          ],
+          "outcomes": [
+            "KİM.9.1.7: İyon oluşumuna ilişkin tümevarımsal akıl yürütebilme",
+            "KİM.9.1.5: Elektronların atom orbitallerine yerleşimi ile atomun kararlılığı arasındaki ilişkiye dair tartışma ortamı oluşturulur (SDB2.1). FARKLILAŞTIRMA",
+            "KİM.9.1.1: Kimya biliminin günlük hayata katkısına ilişkin bilimsel çıkarım yapabilme",
+            "KİM.9.1.2: Farklı ortamlarda kimyasal maddelerin kullanımından kaynaklanan problemleri çözebilme",
+            "KİM.9.1.3: Atom teorilerindeki varsayımları kullanarak bilimsel bilginin değişebilirliğine ilişkin bilimsel çıkarım yapabilme",
+            "KİM.9.1.4: Atom orbitallerinin bağıl enerjilerine ilişkin bilimsel veriye dayalı tahminde bulunabilme",
+            "KİM.9.1.6: Elementlerin periyodik tablodaki yerlerine ilişkin tümevarımsal akıl yürütebilme",
+            "KİM.9.1.8: Elementlerin periyodik özelliklerinin periyodik tablodaki değişimini çözümleyebilme",
+            "KİM.9.2.1: Metalik bağın oluşumuna yönelik tümevarımsal akıl yürütebilme",
+            "KİM.9.2.2: İyonik bağın oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+            "KİM.9.2.3: Kovalent bağ oluşumunu bilimsel gözleme dayalı tahmin edebilme",
+            "KİM.9.2.4: Moleküllerin Lewis nokta yapısına ilişkin çıkarımda bulunabilme"
+          ]
+        },
+        "biyoloji": {
+          "name": "Biyoloji",
+          "keywords": [
+            "biyoloji",
+            "yaşam",
+            "canlı",
+            "sınıflandırma",
+            "hücre",
+            "organel",
+            "madde geçişi"
+          ],
+          "themes": [
+            "1. YAŞAM",
+            "2. ORGANİZASYON"
+          ],
+          "outcomes": [
+            "BİY.9.1.1: a) Biyoloji disiplininde dönüm noktası olarak kabul edilen bilimsel araştırma ve buluşlarla ilgili örnekler [aşı, antibiyotik, DNA’nın yapısı, CrisprCas, kalıtım, klonlama, polimeraz zincir reaksi-",
+            "BİY.9.1.2: Bilimsel araştırma süreçlerinde bilimin doğasını yorumlayabilme",
+            "BİY.9.1.3: Bilimsel araştırmaların bilim etiğine uygunluğu ile ilgili bilgi toplayabilme",
+            "BİY.9.1.4: Çevresindeki canlıların özelliklerini bilimsel olarak gözlemleyebilme",
+            "BİY.9.1.5: İnorganik moleküllerin önemi hakkında bilimsel çıkarım yapabilme",
+            "BİY.9.1.6: Organik moleküllerin yapısı ve çeşitleriyle ilgili bilgi toplayabilme",
+            "BİY.9.1.7: Besinlerin yapısında karbohidrat, lipit ve protein varlığının belirlenmesiyle ilgili deney yapabilme",
+            "BİY.9.1.8: pH ve sıcaklığın enzim aktivitesini etkilediğini gösteren deney yapabilme",
+            "BİY.9.2.2: Hücre zarından madde geçişlerini sınıflandırabilme",
+            "BİY.9.2.3: Küçük moleküllerin hücre zarından pasif geçişi ile ilgili deney yapabilme",
+            "BİY.9.2.4: Canlıları sınıflandırabilme",
+            "BİY.9.2.5: Üç üst âlem (domain) sisteminde yer alan canlıların özellikleri ile ilgili çıkarım yapabilme"
+          ]
+        },
+        "tarih": {
+          "name": "Tarih",
+          "keywords": [
+            "tarih",
+            "ilk çağ",
+            "orta çağ",
+            "uygarlık",
+            "türkistan",
+            "göktürk",
+            "uygur",
+            "tarih bilimi"
+          ],
+          "themes": [
+            "1. GEÇMİŞİN İNŞA",
+            "1. GEÇMİŞİN İNŞA SÜRECİNDE TARİH",
+            "2. ESKİ ÇAĞ MEDENİYETLERİ",
+            "3. ORTA ÇAĞ MEDENİYETLERİ"
+          ],
+          "outcomes": [
+            "TAR.9.1.1: Tarih öğrenmenin bireye ve topluma faydalarını yorumlayabilme",
+            "TAR.9.1.2: Tarihin doğasını farklı kaynaklar üzerinden inceleyebilme a) Farklı kaynaklardan tarihin doğasına ilişkin temel bilgileri tespit eder. b) Farklı kaynakları inceleyerek tarihin doğasına ilişkin temel bilgileri açıklar.",
+            "TAR.9.1.3: Tarihsel bilginin üretim sürecini çözümleyebilme a) Örnek çalışmalar üzerinden tarihsel bilginin üretim sürecindeki aşamaları belirler. b) Örnek çalışmalar üzerinden tarihsel bilginin üretim sürecindeki aşamalar arasında var olan ilişkileri belirler.",
+            "TAR.9.1.4: Dijitalleşmenin tarih araştırma ve yazımının dönüşümüne etkisini değerlendirebilme",
+            "TAR.9.2.1: Tarım Devrimi’nin Eski Çağ medeniyetlerindeki yerleşmeye ve ekonomik faaliyetlere etkisini değerlendirebilme",
+            "TAR.9.2.2: Eski Çağ’daki farklı medeniyetlerin yönetim ve ordu sistemlerini özetleyebilme",
+            "TAR.9.2.3: Eski Çağ medeniyetlerinde hukukun toplumsal düzeni sağlamadaki rolünü sorgulayabilme",
+            "TAR.9.2.4: Eski Çağ toplumlarındaki inançlar ile bilim ve sanat anlayışları arasındaki ilişkiyi yorumlayabilme",
+            "TAR.9.2.5: Türklerde konargöçer yaşama ilişkin bakış açısı geliştirebilme",
+            "TAR.9.3.1: Orta Çağ’da yaşanan kitlesel göçlerin Avrupa ve Asya’da oluşturduğu değişimi neden ve sonuçlarıyla birlikte yorumlayabilme",
+            "TAR.9.3.2: Orta Çağ’daki başlıca devletlerin yönetim ve ordu yapılarını karşılaştırabilme",
+            "TAR.9.3.3: Orta Çağ’daki ticaret yollarının kendi çevresinde meydana getirdiği etkiyi sorgulayabilme"
+          ]
+        },
+        "cografya": {
+          "name": "Coğrafya",
+          "keywords": [
+            "coğrafya",
+            "cografya",
+            "harita",
+            "iklim",
+            "yer şekli",
+            "nüfus",
+            "ekonomi",
+            "afet"
+          ],
+          "themes": [
+            "1. COĞRAFYANIN DOĞASI",
+            "2. MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+            "3. DOĞAL SİSTEMLER VE SÜREÇLER",
+            "4. BEŞERÎ SİSTEMLER VE SÜREÇLER",
+            "5. EKONOMİK FAALİYETLER VE ETKİLERİ",
+            "6. AFETLER VE SÜRDÜRÜLEBİLİR ÇEVRE",
+            "7. BÖLGELER, ÜLKELER VE KÜRESEL BAĞLANTILAR"
+          ],
+          "outcomes": [
+            "COĞ.9.1.1: Coğrafya biliminin konusu ve bölümlerini çözümleyebilme",
+            "COĞ.9.1.2: Örnek olay, olgu veya konu üzerinden mekânsal düşünme ile coğrafya öğrenmenin önemini çözümleyebilme",
+            "COĞ.9.1.3: Coğrafya biliminin gelişimi hakkında bilgi toplayabilme",
+            "COĞ.9.2.2: Türkiye’nin konum özelliklerini algılayabilme",
+            "COĞ.9.2.3: Mekânsal bilgi teknolojilerini oluşturan bileşenleri çözümleyebilme",
+            "COĞ.9.3.2: İklim sisteminin bileşen ve değişkenlerini çözümleyebilme",
+            "COĞ.9.3.3: Türkiye ve dünyadaki farklı iklim türlerine sahip yerlerin iklim verilerini kullanarak tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+            "COĞ.9.3.4: İklim sistemi ve sürecinde meydana gelen değişiklikleri algılayabilme",
+            "COĞ.9.4.3: Türkiye ve farklı ülkelerin nüfus piramitlerinden yararlanarak demografik dönüşüm sürecini yorumlayabilme",
+            "COĞ.9.4.4: Türkiye ve farklı ülkelerdeki nüfusla ilgili fırsat ve sorunların nüfus politikalarının belirlenmesindeki etkisini sorgulayabilme",
+            "COĞ.9.6.2: Afetleri sınıflandırabilme",
+            "COĞ.9.6.3: Bütüncül afet yönetimi uygulamalarını tablo, grafik, şekil ve/veya diyagramlar aracılığıyla yorumlayabilme"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi",
+          "keywords": [
+            "din",
+            "insan",
+            "inanç",
+            "ibadet",
+            "ahlak",
+            "islam"
+          ],
+          "themes": [
+            "Allah-İnsan İlişkisi",
+            "İslam'da İnanç Esasları",
+            "İslam'da İbadetler",
+            "İslam'da Ahlak İlkeleri",
+            "Kur'an'a Göre Hz. Muhammed"
+          ]
+        },
+        "ingilizce": {
+          "name": "İngilizce",
+          "keywords": [
+            "ingilizce",
+            "english",
+            "grammar",
+            "reading"
+          ],
+          "themes": [
+            "Studying Abroad",
+            "My Environment",
+            "Movies",
+            "Human in Nature",
+            "Inspirational People",
+            "Bridging Cultures",
+            "World Heritage"
+          ]
+        }
+      }
+    },
+    "10": {
+      "level": "Lise",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "Lise 10. sınıf Maarif Modeli. Analiz, modelleme ve günlük yaşam bağlamlı sorular üret.",
+      "subjects": {
+        "edebiyat": {
+          "name": "Türk Dili ve Edebiyatı",
+          "keywords": [
+            "edebiyat",
+            "destan",
+            "mesnevi",
+            "halk edebiyatı",
+            "divan",
+            "tiyatro",
+            "roman"
+          ],
+          "themes": [
+            "1. SÖZÜN EZGİSİ",
+            "2. KELİMELERİN RİTMİ",
+            "3. DÜNDEN BUGÜNE",
+            "4. NESİLLERİN MİRASI"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "trigonometri",
+            "dik üçgen",
+            "fonksiyon",
+            "kuadratik",
+            "parabol",
+            "sayma",
+            "olasılık",
+            "analitik",
+            "veri"
+          ],
+          "themes": [
+            "1. GEOMETRİK ŞEKİLLER",
+            "2. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "3. SAYILAR",
+            "4. NİCELİKLER VE DEĞİŞİMLER",
+            "5. SAYMA, ALGORİTMA VE BİLİŞİM",
+            "6. ANALİTİK İNCELEME",
+            "7. VERİDEN OLASILIĞA"
+          ],
+          "outcomes": [
+            "MAT.10.1.2: Üçgenin yardımcı elemanlarının özellikleri ile ilgili çıkarım yapabilme",
+            "MAT.10.1.3: Üçgenin bir kenarı ve o kenara ait yüksekliğinin değişimine bağlı olarak alanının değişimine ilişkin çıkarım yapabilme",
+            "MAT.10.1.4: Sinüs ve kosinüs teoremlerini doğrulayabilme veya ispatlayabilme",
+            "MAT.10.2.2: Başkaları tarafından oluşturulan iki kategorik değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme",
+            "MAT.10.3.2: Birden çok doğal sayının ortak bölenleriyle bunların en büyüğü ve ortak katlarıyla bunların en küçüğü arasındaki ilişkilere dair muhakeme yapabilme",
+            "MAT.10.3.3: Bir doğal sayının belirli doğal sayılara bölümünden kalanlarına dair muhakeme yapabilme",
+            "MAT.10.4.2: Gerçek sayılarda f(x) = x2 şeklinde tanımlı karesel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karesel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+            "MAT.10.4.3: Gerçek sayılarda f(x) = x (x ≥ 0) şeklinde tanımlı karekök referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karekök fonksiyonlarının nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+            "MAT.10.4.5: Doğrusal, karesel, karekök ve rasyonel referans fonksiyonlar ile bu fonksiyonlardan türetilebilen fonksiyonların ters fonksiyonlarına dair çıkarım yapabilme",
+            "MAT.10.4.6: Doğrusal, karesel, karekök, rasyonel referans fonksiyonlar ve bunlardan türetilen fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problemleri çözebilme",
+            "MAT.10.5.2: Cebirsel ve fonksiyonel işlemleri algoritmik bir dille yapılandırabilme",
+            "MAT.10.6.2: Dik koordinat sistemini doğrunun özelliklerini incelemek ve doğru ile ilgili problemleri çözebilmek için uygun bir temsil aracı olarak kullanabilme"
+          ]
+        },
+        "fizik": {
+          "name": "Fizik",
+          "keywords": [
+            "fizik",
+            "kuvvet",
+            "hareket",
+            "enerji",
+            "elektrik",
+            "devre",
+            "ohm",
+            "dalga",
+            "ses",
+            "su dalgası"
+          ],
+          "themes": [
+            "1. KUVVET VE HAREKET",
+            "2. ENERJİ",
+            "3. ELEKTRİK",
+            "4. DALGALAR"
+          ],
+          "outcomes": [
+            "FİZ.10.1.2: İvme ve hız değişimi arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+            "FİZ.10.1.3: Yatay doğrultuda sabit ivmeyle hareket eden cisimlerin hareket grafiklerinden elde edilen matematiksel modelleri yorumlayabilme",
+            "FİZ.10.2.2: İş, enerji ve güç kavramlarına ilişkin çıkarım yapabilme",
+            "FİZ.10.2.3: Enerji biçimlerini karşılaştırabilme",
+            "FİZ.10.2.4: Mekanik enerjiyi çözümleyebilme",
+            "FİZ.10.2.5: Yenilenebilen ve yenilenemeyen enerji kaynaklarını karşılaştırabilme",
+            "FİZ.10.3.2: Elektrik yükünün hareketi üzerinden elektrik akımı kavramını çözümleyebilme",
+            "FİZ.10.3.3: Ohm Yasası ile ilgili tümevarımsal akıl yürütebilme",
+            "FİZ.10.3.4: Dirençlerin bağlanma türüne göre eşdeğer dirence ilişkin bilimsel çıkarım yapabilme",
+            "FİZ.10.3.5: Üreteçlerin bağlanma türüne göre devreye sağladıkları potansiyel farka ilişkin bilimsel çıkarım yapabilme",
+            "FİZ.10.3.6: Elektrik akımının oluşturabileceği tehlikelere karşı alınması gereken önlemlerle ilgili bilgi toplayabilme",
+            "FİZ.10.3.7: Topraklama olayının önemini sorgulayabilme"
+          ]
+        },
+        "kimya": {
+          "name": "Kimya",
+          "keywords": [
+            "kimya",
+            "mol",
+            "tepkime",
+            "gaz",
+            "çözelti",
+            "sürdürülebilirlik"
+          ],
+          "themes": [
+            "1. ETKİLEŞİM",
+            "2. ÇEŞİTLİLİK",
+            "3. SÜRDÜRÜLEBİLİRLİK"
+          ],
+          "outcomes": [
+            "KİM.10.1.1: Kimyasal değişimlere ilişkin kanıtları belirlemeye yönelik bilimsel gözlem yapabilme",
+            "KİM.10.1.2: Kimyasal tepkimelerin oluşumunu açıklamak için bilimsel model oluşturabilme",
+            "KİM.10.1.3: Kimyasal tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem yapabilme",
+            "KİM.10.1.4: Mol kavramına ilişkin operasyonel tanımlama yapabilme",
+            "KİM.10.1.5: Saf maddelerin ölçülebilir özellikleri arasındaki ilişkileri belirlemeye yönelik tümdengelimsel akıl yürütebilme",
+            "KİM.10.1.6: Kimyasal tepkime denklemlerinde tanecik sayılarının tutarsızlıklarına ilişkin çelişkiyi giderebilme",
+            "KİM.10.1.7: Kimyasal tepkimelerde stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütebilme",
+            "KİM.10.1.8: Gazların özelliklerine ilişkin bilimsel gözlem yapabilme",
+            "KİM.10.1.9: Gazların özellikleri arasındaki ilişkileri bilimsel sorgulayabilme",
+            "KİM.10.1.10: İdeal gaz denklemini tümevarımsal akıl yürütme yoluyla oluşturabilme",
+            "KİM.10.1.11: Gazların farklı ortamlarda yayılmasına ilişkin deney yapabilme",
+            "KİM.10.2.1: Çözünme sürecine ilişkin bilimsel model oluşturabilme"
+          ]
+        },
+        "biyoloji": {
+          "name": "Biyoloji",
+          "keywords": [
+            "biyoloji",
+            "enerji",
+            "fotosentez",
+            "solunum",
+            "ekoloji",
+            "ekosistem",
+            "madde döngüsü"
+          ],
+          "themes": [
+            "1. ENERJİ",
+            "2. EKOLOJİ"
+          ],
+          "outcomes": [
+            "BİY.10.1.2: Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+            "BİY.10.1.3: Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapabilme",
+            "BİY.10.1.4: Kemosentez hakkında bilgi toplayabilme",
+            "BİY.10.1.5: Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırabilme",
+            "BİY.10.1.6: İnsanda enerji eldesi için sindirim, emilim ve taşıma süreçlerinin gerekliliği ile ilgili bilimsel çıkarım yapabilme",
+            "BİY.10.1.7: Hücresel solunum reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+            "BİY.10.1.8: Farklı besin gruplarından enerji eldesi süreçlerini karşılaştırabilme",
+            "BİY.10.1.9: Fermantasyon ile ilgili deney yapabilme",
+            "BİY.10.1.10: Besinlerden elde edilen enerjinin canlının metabolik süreçlerine katkısı ile ilgili bilimsel çıkarım yapabilme",
+            "BİY.10.2.2: Komünitelerde ve popülasyonlarda görülen etkileşimleri ve değişimleri sorgulayabilme",
+            "BİY.10.2.3: Ekosistemdeki enerji akışıyla ilgili tümevarımsal akıl yürütebilme",
+            "BİY.10.2.4: Madde döngüleri ile ilgili bilimsel model oluşturabilme"
+          ]
+        },
+        "tarih": {
+          "name": "Tarih",
+          "keywords": [
+            "tarih",
+            "selçuklu",
+            "türkiye tarihi",
+            "beylik",
+            "osmanlı",
+            "fetih",
+            "istanbul"
+          ],
+          "themes": [
+            "1. TÜRKİSTAN’DAN TÜRKİYE’YE (1040-1299)",
+            "2. BEYLİKTEN DEVLETE OSMANLI (1299-1453)",
+            "3. CİHAN DEVLETİ OSMANLI (1453-1683)"
+          ],
+          "outcomes": [
+            "TAR.10.1.1: Türkistan’dan Türkiye’ye uzanan süreçte 1040-1299 yılları arasında meydana gelen önemli askerî mücadelelerin Türk tarihinin seyrine etkilerini karşılaştırabilme",
+            "TAR.10.1.2: Türkistan’dan Türkiye’ye uzanan süreçte Türklerde devlet ve ordu teşkilatında meydana gelen değişim ve sürekliliği yorumlayabilme",
+            "TAR.10.1.3: Türkistan’dan Türkiye’ye uzanan süreçte Türklerin sosyoekonomik faaliyetleri ile yerleşme ve şehirleşme anlayışları arasındaki ilişkiyi sorgulayabilme",
+            "TAR.10.1.4: Türkistan’dan Türkiye’ye uzanan süreçte Türk-İslam medeniyetinde bilim, kültür, eğitim ve sanat alanlarında meydana gelen gelişmeleri Anadolu’nun Türkleşme ve İslamlaşma sürecine etkisi açısından değerlendirebilme",
+            "TAR.10.2.1: Osmanlı Devleti’nin kuruluşuna dair farklı görüşleri tartışabilme",
+            "TAR.10.2.2: 1299-1453 yılları arasında Osmanlı Devleti’nin Anadolu ve Rumeli’de gerçekleştirdiği siyasi ve askerî mücadeleleri yorumlayabilme",
+            "TAR.10.2.3: Osmanlı Devleti’nin ordu, hukuk ve toprak sistemi ile devletleşme süreci arasındaki ilişkiyi çözümleyebilme",
+            "TAR.10.2.4: Osmanlı Devleti’nin fethettiği topraklarda kalıcı olabilmek için izlediği politikaları sorgulayabilme",
+            "TAR.10.2.5: Osmanlı Devleti’nin ilim ve irfan geleneğinin oluşmasında şehir, kurum ve şahsiyetlerin etkilerine dair fikirler üretebilme",
+            "TAR.10.3.1: 1453-1683 yılları arasındaki siyasi ve askerî mücadelelerin Osmanlı Devleti’nin cihan devleti hâline gelmesindeki rolüne ilişkin özgün fikirler üretebilme",
+            "TAR.10.3.2: 1453-1683 yılları arasında Osmanlı Devleti’nin yönetim ve ordu yapısında meydana gelen değişim ve sürekliliğe ilişkin kaynakları yorumlayabilme",
+            "TAR.10.3.3: Avrupalıların sömürgeci politikalarının etkilerini tarihsel bağlamı içerisinde değerlendirebilme"
+          ]
+        },
+        "cografya": {
+          "name": "Coğrafya",
+          "keywords": [
+            "coğrafya",
+            "cografya",
+            "iç kuvvet",
+            "dış kuvvet",
+            "yerleşim",
+            "ekonomi",
+            "afet"
+          ],
+          "themes": [
+            "1. COĞRAFYANIN DOĞASI",
+            "2. MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+            "3. DOĞAL SİSTEMLER VE SÜREÇLER",
+            "4. BEŞERÎ SİSTEMLER VE SÜREÇLER",
+            "5. EKONOMİK FAALİYETLER VE ETKİLERİ",
+            "6. AFETLER VE SÜRDÜRÜLEBİLİR ÇEVRE",
+            "7. BÖLGELER, ÜLKELER VE KÜRESEL BAĞLANTILAR"
+          ],
+          "outcomes": [
+            "COĞ.10.2.2: Mekânsal bilgi teknolojilerini kullanarak altlık haritalar üzerinde mekânsal veriler oluşturabilme",
+            "COĞ.10.3.2: Yeryüzü şekillerinin oluşumunda etkili olan aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri yapılandırabilme",
+            "COĞ.10.3.3: Yeryüzü şekillerinin oluşumunu aşınım ve birikim süreçleri açısından çözümleyebilme",
+            "COĞ.10.3.4: Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha/sanal saha çalışmalarıyla araştırabilme",
+            "COĞ.10.3.5: Yakın çevresindeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
+            "COĞ.10.4.2: Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme",
+            "COĞ.10.5.2: Ekonomik sektörlerin dağılımını gösteren tablo, grafik, şekil ve/veya diyagramlar üzerinden farklı gelişmişlik seviyesine sahip ülkeleri karşılaştırabilme",
+            "COĞ.10.5.3: Ekonomik sektörlerin Türkiye ekonomisindeki yeri ve önemini gösteren tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+            "COĞ.10.6.2: Afete dirençli yaşam alanlarının coğrafi koşullarını çözümleyebilme",
+            "COĞ.10.6.3: Mekânın özelliklerine göre afetlerden korunma uygulamalarına karar verebilme",
+            "COĞ.10.6.4: Afetlerden korunma amacı ile afet bilinci oluşturmanın faydalarını yansıtabilme"
+          ]
+        },
+        "felsefe": {
+          "name": "Felsefe",
+          "keywords": [
+            "felsefe",
+            "varlık",
+            "bilgi",
+            "bilim",
+            "ahlak",
+            "din felsefesi",
+            "siyaset",
+            "sanat"
+          ],
+          "themes": [
+            "1. FELSEFENİN DOĞASI",
+            "2. FELSEFE, MANTIK VE ARGÜMANTASYON",
+            "3. VARLIK FELSEFESİ",
+            "4. BİLGİ FELSEFESİ",
+            "5. AHLAK FELSEFESİ",
+            "6. ESTETİK VE SANAT FELSEFESİ",
+            "7. SİYASET FELSEFESİ",
+            "8. DİN FELSEFESİ",
+            "9. BİLİM FELSEFESİ"
+          ],
+          "outcomes": [
+            "FEL.10.1.1: Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
+            "FEL.10.2.2: Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme."
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi",
+          "keywords": [
+            "din",
+            "islam",
+            "bilim",
+            "sanat",
+            "ahlak",
+            "kültür"
+          ],
+          "themes": [
+            "İslam ve Hayat",
+            "Hz. Muhammed ve Gençlik",
+            "Din ve Sosyal Değişim",
+            "İslam Düşüncesinde İtikadi ve Fıkhi Yorumlar"
+          ]
+        }
+      }
+    },
+    "11": {
+      "level": "Lise",
+      "program": "Türkiye Yüzyılı Maarif Modeli (2026-2027)",
+      "pedagogy": "Lise 11. sınıf Maarif Modeli (2026-2027 ilk uygulama yılı). Sadeleştirilmiş güncel Maarif temalarına sadık kal; kaldırılan eski alt başlıkları (ör. çember analitiği veya kapsam dışı formüller) sorma.",
+      "subjects": {
+        "edebiyat": {
+          "name": "Türk Dili ve Edebiyatı",
+          "keywords": [
+            "edebiyat",
+            "tanzimat",
+            "servetifünun",
+            "milli edebiyat",
+            "cumhuriyet",
+            "makale",
+            "eleştiri"
+          ],
+          "themes": [
+            "1. SANATIN DİLİ",
+            "2. SÖZÜN PEŞİNDE",
+            "3. OKURUN DÜNYASI",
+            "4. SÖZÜN EBRUSU",
+            "1. BİR DİYECEĞİM VAR!",
+            "2. KÜLTÜR YOLCULUĞU",
+            "3. YAŞAMIN İZİNDE",
+            "4. HAYATIN AYNASI"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik",
+          "keywords": [
+            "matematik",
+            "fonksiyon",
+            "trigonometri",
+            "analitik",
+            "dönüşüm",
+            "çember",
+            "uzay geometri",
+            "olasılık",
+            "dizi"
+          ],
+          "themes": [
+            "1. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "2. GEOMETRİK ŞEKİLLER",
+            "3. NİCELİKLER VE DEĞİŞİMLER (1)",
+            "3. NİCELİKLER VE DEĞİŞİMLER (2)",
+            "3. NİCELİKLER VE DEĞİŞİMLER (3)"
+          ],
+          "outcomes": [
+            "MAT.11.1.2: Başkaları tarafından oluşturulan iki nicel değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme",
+            "MAT.11.2.2: Özel dörtgenlerin kenar, açı, köşegen ve simetri özelliklerinden hareketle aralarındaki ilişkileri yapılandırabilme",
+            "MAT.11.2.3: Çokgenleri içbükey veya dışbükey olarak sınıflandırabilme",
+            "MAT.11.2.4: Dışbükey çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerine dair çıkarım yapabilme",
+            "MAT.11.2.5: Çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerini içeren problemler çözebilme",
+            "MAT.11.3.2: Trigonometrik fonksiyonlarla ifade edilebilen denklemleri içeren problemleri çözebilme",
+            "MAT.11.3.4: Üstel fonksiyonların ters fonksiyonlarını inceleyerek logaritmik fonksiyona dair çıkarım yapabilme",
+            "MAT.11.3.6: Gerçek yaşam durumlarında üstel ve logaritmik fonksiyonlarla ifade edilen denklem ve eşitsizlikleri içeren problemler çözebilme",
+            "MAT.11.3.8: Fonksiyonlarda dört işlem özelliklerini yorumlayabilme"
+          ]
+        },
+        "fizik": {
+          "name": "Fizik",
+          "keywords": [
+            "fizik",
+            "kuvvet",
+            "hareket",
+            "atış",
+            "momentum",
+            "tork",
+            "elektrik",
+            "manyetizma",
+            "indüksiyon",
+            "optik",
+            "ayna",
+            "mercek"
+          ],
+          "themes": [
+            "1. KUVVET VE HAREKET",
+            "2. ELEKTRİK VE MANYETİZMA",
+            "3. OPTİK"
+          ],
+          "outcomes": [
+            "FİZ.11.1.2: Serbest düşme hareketi ile ilgili kanıt kullanabilme",
+            "FİZ.11.1.3: İki boyutta sabit ivmeli hareket ile ilgili tümevarımsal akıl yürütebilme",
+            "FİZ.11.1.4: Newton'ın Hareket Yasaları ile ilgili tümevarımsal akıl yürütebilme",
+            "FİZ.11.1.5: Newton'ın Hareket Yasalarını serbest cisim diyagramını kullanarak yorumlayabilme",
+            "FİZ.11.1.6: Statik ve kinetik sürtünme kuvvetlerini karşılaştırabilme",
+            "FİZ.11.1.7: Sürtünme kuvvetinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+            "FİZ.11.1.8: Limit hızı etkileyen değişkenler ile ilgili bilimsel çıkarım yapabilme",
+            "FİZ.11.1.9: Düzgün çembersel hareket yapan cisimlerin yörüngeleri ve hız vektörleri hakkında analojik akıl yürütebilme",
+            "FİZ.11.1.10: Düzgün çembersel hareketin değişkenleri arasındaki ilişkilerin matematiksel olarak modellenmesine ilişkin tümevarımsal akıl yürütebilme",
+            "FİZ.11.2.2: Elektriksel alanın matematiksel modeline yönelik tümevarımsal akıl yürütebilme",
+            "FİZ.11.2.3: Faraday kafesi ve Faraday kafesinin kullanım alanları ile ilgili bilgi toplayabilme",
+            "FİZ.11.2.4: Mıknatısların birbiriyle etkileşimine yönelik bilimsel gözlem yapabilme"
+          ]
+        },
+        "kimya": {
+          "name": "Kimya",
+          "keywords": [
+            "kimya",
+            "modern atom",
+            "orbital",
+            "enerji",
+            "hız",
+            "denge",
+            "asit",
+            "baz",
+            "çözünürlük"
+          ],
+          "themes": [
+            "1. ETKİLEŞİM",
+            "2. ÇEŞİTLİLİK",
+            "3. SÜRDÜRÜLEBİLİRLİK"
+          ],
+          "outcomes": [
+            "KİM.11.1.1: Fiziksel ve kimyasal olaylardaki enerji değişimine ilişkin deney yapabilme",
+            "KİM.11.1.2: Maddelerin enerji kaynağı olma potansiyeline ilişkin hipotezler oluşturabilme",
+            "KİM.11.1.3: Bağ enerjileri temelinde tepkimelerin entalpi değişimine ilişkin tümevarımsal akıl yürütebilme",
+            "KİM.11.1.4: Kimyasal tepkimelerin standart tepkime entalpilerini standart oluşum entalpi verilerini kullanarak tahmin edebilme",
+            "KİM.11.1.5: Kimyasal tepkimelerin gerçekleşme şartlarını açıklamak için kanıt kullanabilme",
+            "KİM.11.1.6: Tepkime hızının zamanla değişimini bilimsel veriye dayalı tahmin edebilme",
+            "KİM.11.1.7: Tepkime hızına etki eden faktörleri bilimsel sorgulayabilme",
+            "KİM.11.1.8: Kimyasal tepkimelerin hız denklemini bilimsel veriye dayalı tahmin edebilme",
+            "KİM.11.2.1: Tepkimelerin tersinir olabileceğine ilişkin bilimsel gözlem yapabilme",
+            "KİM.11.2.2: Tepkimelerdeki denge sürecine ilişkin bilimsel gözleme dayalı tahminde bulunabilme",
+            "KİM.11.2.3: Denge sabiti ifadesinin oluşturulmasına ilişkin tümevarımsal akıl yürütebilme",
+            "KİM.11.2.4: Tersinir tepkimelerin dengeye ulaşıp ulaşmadığını bilimsel veriye dayalı tahmin edebilme"
+          ]
+        },
+        "biyoloji": {
+          "name": "Biyoloji",
+          "keywords": [
+            "biyoloji",
+            "sinir",
+            "endokrin",
+            "duyu",
+            "destek",
+            "sindirim",
+            "dolaşım",
+            "solunum",
+            "boşaltım",
+            "üreme"
+          ],
+          "themes": [
+            "1. TEPKİ",
+            "2. HOMEOSTAZİ"
+          ],
+          "outcomes": [
+            "BİY.11.1.2: Bitkisel hormonların etkileri hakkında akıl yürütebilme",
+            "BİY.11.1.3: Bitkilerdeki tepki mekanizmalarını sınıflandırabilme",
+            "BİY.11.1.4: Bitkilerde yönelme hareketlerini gözlemleyebileceği deney yapabilme",
+            "BİY.11.1.5: Duyu reseptörlerini ve duyu reseptörlerinin bulunduğu duyu organlarını sınıflandırabilme",
+            "BİY.11.1.6: Hayvanlardaki sinir sistemi farklılıkları ile ilgili analojik akıl yürütebilme",
+            "BİY.11.1.7: İnsanda sinir sistemi yapısını çözümleyebilme",
+            "BİY.11.1.8: Refleks olayını yorumlayabilme",
+            "BİY.11.1.9: Harekete dayalı tepkinin oluşmasında iskelet, kas ve eklemlerin eş güdümlü çalışmasıyla ilgili eleştirel düşünebilme",
+            "BİY.11.1.10: İskelet kaslarının kasılma ve gevşeme mekanizması ile ilgili bilimsel model oluşturabilme",
+            "BİY.11.1.11: Bağışıklığı sınıflandırabilme",
+            "BİY.11.1.12: Alerjik tepkilerin oluşumunu sorgulayabilme",
+            "BİY.11.2.2: Homeostatik süreçleri sorgulayabilme"
+          ]
+        },
+        "tarih": {
+          "name": "Tarih",
+          "keywords": [
+            "tarih",
+            "osmanlı",
+            "ıslahat",
+            "tanzimat",
+            "meşrutiyet",
+            "sanayi inkılabı",
+            "fransız ihtilali"
+          ],
+          "themes": [
+            "1. DEĞİŞEN DÜNYADA OSMANLI (1683-1789)",
+            "2. DÖNÜŞÜM SÜRECİNDE OSMANLI (1789-1908)",
+            "3. SAVAŞLAR SARMALINDA OSMANLI (1908-1918)"
+          ],
+          "outcomes": [
+            "TAR.11.1.1: Osmanlı Devleti’nin 1683-1789 yılları arasındaki siyasi ve askerî mücadelelerini sonuçları açısından değerlendirebilme",
+            "TAR.11.1.2: Lale Devri’nde Osmanlı devlet ve toplum hayatında meydana gelen değişimi tarihsel bağlamı içerisinde yorumlayabilme",
+            "TAR.11.1.3: 1755 Lizbon ve 1766 İstanbul depremlerini ortaya çıkardığı etkiler bakımından karşılaştırabilme",
+            "TAR.11.1.4: Sanayi Devrimi’nin meydana getirdiği siyasi, sosyal ve ekonomik değişimi neden ve sonuçlarıyla birlikte yorumlayabilme",
+            "TAR.11.2.1: Fransız İhtilali’nin devlet ve toplum hayatında meydana getirdiği değişimi neden ve sonuçlarıyla yorumlayabilme",
+            "TAR.11.2.2: 1789-1908 yılları arasında meydana gelen siyasi, askerî ve idari gelişmelerin Osmanlı Devleti’nin yönetim ve toplum yapısına etkilerini sorgulayabilme",
+            "TAR.11.2.3: 1789-1908 yılları arasında Osmanlı Devleti’nde bilim, sanat ve teknoloji alanlarında yapılan uygulamaları yorumlayabilme",
+            "TAR.11.2.4: Osmanlı Devleti’nin sanayileşmede geri kalmasına neden olan etmenleri ortadan kaldırmaya yönelik alternatif fikirler üretebilme",
+            "TAR.11.3.1: 1908-1918 yılları arasında Osmanlı Devleti’nde meydana gelen siyasi ve askerî gelişmelerin sonuçlarını tarihsel bağlamı içerisinde değerlendirebilme",
+            "TAR.11.3.2: 1908-1918 yılları arasında yaşanan kitlesel göç ve salgınların Osmanlı devlet ve toplum hayatına etkilerine ilişkin bakış açısı geliştirebilme",
+            "TAR.11.3.3: Osmanlı Devleti’nin insanlık tarihine katkılarına ilişkin oluşturduğu özgün ürünleri paylaşabilme"
+          ]
+        },
+        "cografya": {
+          "name": "Coğrafya",
+          "keywords": [
+            "coğrafya",
+            "cografya",
+            "biyoçeşitlilik",
+            "ekosistem",
+            "nüfus politikası",
+            "ekonomi",
+            "küresel ticaret"
+          ],
+          "themes": [
+            "1. Coğrafyanın Doğası: COĞ.11.1.1.",
+            "2. Mekânsal Bilgi Teknolojileri: COĞ.11.2.1.",
+            "3. Doğal Sistemler ve Süreçler: COĞ.11.3.1, COĞ.11.3.2.",
+            "4. Beşerî Sistemler ve Süreçler: COĞ.11.4.1.",
+            "5. Ekonomik Faaliyetler ve Etkileri: COĞ.11.5.1, COĞ.11.5.4.",
+            "6. Afetler ve Sürdürülebilir Çevre: COĞ.11.6.1.",
+            "7. Bölgeler, Ülkeler ve Küresel Bağlantılar: COĞ.11.7.1.",
+            "1. Coğrafyanın Doğası: COĞ.12.1.1.",
+            "2. Mekânsal Bilgi Teknolojileri: COĞ.12.2.1.",
+            "3. Doğal Sistemler ve Süreçler: COĞ.12.3.1, COĞ.12.3.3."
+          ],
+          "outcomes": [
+            "COĞ.11.3.2: Türkiye’deki su kaynaklarının çevresel, ekonomik, politik ve sosyokültürel etkilerini sorgulayabilme",
+            "COĞ.11.4.2: Türkiye ve dünyadaki yerleşmelerin etki alanını sorgulayabilme",
+            "COĞ.11.5.2: Dünya ve Türkiye’deki tarım uygulamalarını sürdürülebilirlik ölçütlerine göre değerlendirebilme",
+            "COĞ.11.5.3: Dünya ve Türkiye’de bulunan stratejik-kritik madenlerin ülke ekonomileri ve ülkeler arası ilişkilerdeki yerine yönelik çıkarım yapabilme",
+            "COĞ.11.5.4: Dünya ve Türkiye’deki enerji kaynaklarının kullanımında meydana gelen değişim ve sürekliliği algılayabilme",
+            "COĞ.11.5.5: Sanayi faaliyetlerinin mekânsal etkilerini sorgulayabilme",
+            "COĞ.11.6.2: Küresel iklim değişikliğinin etkilerini azaltma ve iklim değişikliğine uyum sağlamaya yönelik stratejileri tartışabilme",
+            "COĞ.11.6.3: Türkiye’de bulunan su kaynaklarının sürdürülebilir kullanımını sorgulayabilme",
+            "COĞ.11.7.2: Örnek bir ülkenin tarımsal üretim özelliklerini coğrafi açıdan özetleyebilme",
+            "COĞ.11.7.3: Örnek ülkelerin sanayileşme süreçlerini coğrafi açıdan karşılaştırabilme",
+            "COĞ.11.7.4: Örnek bir ülkede yürütülen madencilik faaliyetleriyle ilgili tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+            "COĞ.11.7.5: Örnek ülkelerin enerji kaynaklarını coğrafi açıdan karşılaştırabilme"
+          ]
+        },
+        "felsefe": {
+          "name": "Felsefe",
+          "keywords": [
+            "felsefe",
+            "ilk çağ",
+            "orta çağ",
+            "aydınlanma",
+            "modern felsefe",
+            "20. yüzyıl"
+          ],
+          "themes": [
+            "1. ÇEVRE SORUNLARI VE FELSEFE",
+            "2. TEKNOLOJİ VE HAYAT",
+            "3. AKIL VE İNANÇ",
+            "4. EDEBİYAT VE FELSEFE",
+            "5. HAYATIN ANLAMI",
+            "6. HUKUK VE FELSEFE"
+          ],
+          "outcomes": [
+            "FEL.11.1.2: Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme",
+            "FEL.11.2.2: Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+            "FEL.11.3.2: Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+            "FEL.11.4.2: Edebiyat felsefe ilişkisi ile ilgili felsefi düşünce ortaya koyabilme",
+            "FEL.11.5.2: Hayatın anlamına ilişkin felsefi düşünce ortaya koyabilme",
+            "FEL.11.6.2: Hukuk sorunları üzerine felsefi düşünce ortaya koyabilme"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi",
+          "keywords": [
+            "din",
+            "ahiret",
+            "kuran",
+            "inanç",
+            "felsefi yaklaşım",
+            "yahudilik",
+            "hristiyanlık"
+          ],
+          "themes": [
+            "Dünya ve Ahiret",
+            "Kur'an'a Göre Hz. Muhammed",
+            "Kur'an'da Bazı Kavramlar",
+            "İnançla İlgili Meseleler",
+            "Yahudilik ve Hristiyanlık"
+          ]
+        }
+      }
+    },
+    "12": {
+      "level": "Lise (YKS / TYT-AYT)",
+      "program": "MEB Öğretim Programı — YKS (2026-2027 Geçiş Sınıfı)",
+      "pedagogy": "12. sınıf ve YKS (TYT/AYT) düzeyi. ÖSYM tarzı çok adımlı, ayırt edici, kesin formül ve birim kontrollü sorular ve çözümler üret.",
+      "subjects": {
+        "edebiyat": {
+          "name": "Türk Dili ve Edebiyatı (AYT)",
+          "keywords": [
+            "edebiyat",
+            "cumhuriyet",
+            "modern",
+            "postmodern",
+            "şiir",
+            "roman",
+            "ayt"
+          ],
+          "themes": [
+            "1. BENİM YOLCULUĞUM",
+            "2. TOPLUMUN AHENGİ",
+            "3. HAYATIN DENGESİ",
+            "4. HAYALİMDEKİ YARIN"
+          ]
+        },
+        "matematik": {
+          "name": "Matematik (AYT)",
+          "keywords": [
+            "matematik",
+            "logaritma",
+            "dizi",
+            "trigonometri",
+            "limit",
+            "süreklilik",
+            "türev",
+            "integral",
+            "çember analitiği",
+            "ayt",
+            "yks"
+          ],
+          "themes": [
+            "1. NİCELİKLER VE DEĞİŞİMLER",
+            "2. MANTIKSAL ÇIKARIM",
+            "3. ALGORİTMA VE BİLİŞİM",
+            "4. GEOMETRİK ŞEKİLLER",
+            "5. İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+            "1. NİCELİKLER VE DEĞİŞİMLER (1)",
+            "1. NİCELİKLER VE DEĞİŞİMLER (2)",
+            "2. GEOMETRİK ŞEKİLLER",
+            "3. GEOMETRİK CİSİMLER",
+            "4. DEĞİŞİMİN MATEMATİĞİ (1)"
+          ],
+          "outcomes": [
+            "MAT.12.1.2: Gerçek sayılarda tanımlı fonksiyonlar ile gerçek sayı dizilerini karşılaştırabilme",
+            "MAT.12.1.4: Gerçek katsayılı tek değişkenli polinom fonksiyonların nitel özelliklerine dair çıkarım yapabilme",
+            "MAT.12.1.5: Polinom ve rasyonel fonksiyonlarla ifade edilebilen denklem ve eşitsizlikleri içeren problemleri çözebilme",
+            "MAT.12.2.2: Çemberin açı, kiriş ve teğet özellikleri ile ilgili çıkarım yapabilme",
+            "MAT.12.2.3: Çemberin açı, kiriş, teğet özelliklerini ve dairenin alanını kullanarak problem çözme",
+            "MAT.12.3.2: Dik prizma ile dik dairesel silindirden yararlanarak dik piramit, dik dairesel koni ve kürenin elemanları, yüzey alanları ve hacimleri arasındaki ilişkilere dair analojik akıl yürütebilme",
+            "MAT.12.3.3: Geometrik cisimlerin elemanları, yüzey alanı ve hacim bağıntılarını içeren problemleri çözebilme",
+            "MAT.12.4.2: Cebirsel temsili verilen bir fonksiyonun belirli bir noktadaki veya sonsuzdaki limiti hakkında muhakeme yapabilme",
+            "MAT.12.4.3: Bir fonksiyonun bir noktadaki limitinin belirsizlik durumunu yorumlayabilme",
+            "MAT.12.4.4: Bir fonksiyonun tanımlı olduğu noktalardaki sürekliliğini yorumlayabilme",
+            "MAT.12.4.6: Fonksiyonların türevinin olmadığı noktalar hakkında çıkarım yapabilme",
+            "MAT.12.4.7: Türevin limit gösteriminden faydalanarak iki fonksiyonun toplamı, farkı, çarpımı, bölümü ve bileşkesinin türevine ilişkin muhakeme yapabilme"
+          ]
+        },
+        "fizik": {
+          "name": "Fizik (AYT)",
+          "keywords": [
+            "fizik",
+            "çembersel",
+            "açısal momentum",
+            "kepler",
+            "basit harmonik",
+            "dalga mekaniği",
+            "atom fiziği",
+            "radyoaktivite",
+            "modern fizik",
+            "fotoelektrik",
+            "ayt",
+            "yks"
+          ],
+          "themes": [
+            "1. KUVVET VE HAREKET",
+            "2. ENERJİ",
+            "3. DALGALAR",
+            "4. MADDE VE DOĞASI"
+          ],
+          "outcomes": [
+            "FİZ.12.1.2: Denge, kütle merkezi ve ağırlık merkezi ile ilgili kanıt kullanabilme",
+            "FİZ.12.1.3: İtme (İmpuls) ve momentum değişimi arasındaki ilişkiye yönelik bilimsel çıkarım yapabilme",
+            "FİZ.12.1.4: Momentumun korunumunu veriye dayalı tahmin edebilme",
+            "FİZ.12.1.5: Eylemsizlik momentine yönelik tümevarımsal akıl yürütebilme",
+            "FİZ.12.1.6: Açısal momentumun korunumuna yönelik tümevarımsal akıl yürütebilme",
+            "FİZ.12.2.2: Yay sabitinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+            "FİZ.12.2.3: Yayın esneklik potansiyel enerjisinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+            "FİZ.12.2.4: Sürtünme kuvvetinin yaptığı işe yönelik tümevarımsal akıl yürütebilme",
+            "FİZ.12.2.5: Enerjinin dönüşümü ve korunumuna ilişkin bilimsel çıkarım yapabilme",
+            "FİZ.12.2.6: Mekanik sistemlerin verimi ile ilgili tümevarımsal akıl yürütebilme",
+            "FİZ.12.3.2: Dairesel su dalgalarında girişim olayına ilişkin tümevarımsal akıl yürütebilme",
+            "FİZ.12.3.3: Işıkta girişim ile ilgili deney yapabilme"
+          ]
+        },
+        "kimya": {
+          "name": "Kimya (AYT)",
+          "keywords": [
+            "kimya",
+            "elektrokimya",
+            "pil",
+            "elektroliz",
+            "organik",
+            "karbon",
+            "alkan",
+            "alken",
+            "alkin",
+            "alkol",
+            "karboksilik",
+            "ayt"
+          ],
+          "themes": [
+            "1. ETKİLEŞİM",
+            "2. ÇEŞİTLİLİK",
+            "3. SÜRDÜRÜLEBİLİRLİK"
+          ],
+          "outcomes": [
+            "KİM.12.1.1: İndirgenme-yükseltgenme (redoks) tepkime sürecine ilişkin bilimsel gözlem yapabilme",
+            "KİM.12.1.2: Metallerin aktiflik sıralamasını belirlemeye ilişkin bilimsel sorgulama yapabilme",
+            "KİM.12.1.3: Galvanik bir hücrenin özelliklerini bilimsel gözleme dayalı tahmin edebilme",
+            "KİM.12.1.4: Standart hücre potansiyelinin hesaplanmasına ilişkin tümevarımsal akıl yürütebilme",
+            "KİM.12.1.5: Galvanik hücrelerin potansiyelini etkileyen faktörlere ilişkin hipotez oluşturabilme",
+            "KİM.12.1.6: Elektrolitik bir hücrenin özelliklerini bilimsel gözlemlere dayalı tahmin edebilme",
+            "KİM.12.1.7: Elektroliz olayında madde-elektrik akımı miktarı ilişkisini açıklayabilmek için kanıt kullanabilme",
+            "KİM.12.1.8: Metallerin elektrolizle kaplanmasına yönelik deney yapabilme",
+            "KİM.12.1.9: Korozyonu önlemeye yönelik bilimsel sorgulama yapabilme",
+            "KİM.12.2.1: Molekülleri oluşturan atomlar arasındaki sigma ve pi bağlarını açıklamak için kanıt kullanabilme",
+            "KİM.12.2.2: Hibrit orbitallerinin oluşumunu açıklamak için kanıt kullanabilme",
+            "KİM.12.2.3: Moleküllerin geometrisinin belirlenmesine ilişkin çıkarımda bulunabilme"
+          ]
+        },
+        "biyoloji": {
+          "name": "Biyoloji (AYT)",
+          "keywords": [
+            "biyoloji",
+            "nükleik asit",
+            "dna",
+            "rna",
+            "protein sentezi",
+            "genetik mühendisliği",
+            "fotosentez",
+            "solunum",
+            "bitki biyolojisi",
+            "ayt"
+          ],
+          "themes": [
+            "1. YAŞAM",
+            "1. ÜREME",
+            "2. GEN"
+          ],
+          "outcomes": [
+            "BİY.12.1.2: Hücredeki genetik materyalin organizasyonunu çözümleyebilme",
+            "BİY.12.1.3: Canlılarda hücre döngüsü ve hücre bölünmesini sorgulayabilme",
+            "BİY.12.1.4: Kromozomlarda ayrılmamanın sonuçlarıyla ilgili bilimsel çıkarım yapabilme",
+            "BİY.12.1.5: Üreme hücrelerinin oluşum süreci ve yapılarını karşılaştırabilme",
+            "BİY.12.1.6: Eşeysiz ve eşeyli üreme ile ilgili bilimsel çıkarım yapabilme",
+            "BİY.12.1.7: Erkek ve dişi üreme sistemlerinin yapısı ve işleyişiyle ilgili bilgi toplayabilme",
+            "BİY.12.1.8: Embriyonik gelişimle ilgili bilgi toplayabilme",
+            "BİY.12.1.9: Çiçeğin kısımları ve görevleriyle ilgili bilimsel gözlem yapabilme",
+            "BİY.12.1.10: Çimlenmeyi etkileyen faktörleri gözlemleyebileceği deney yapabilme",
+            "BİY.12.2.2: DNA replikasyonunun bilimsel modelini oluşturabilme",
+            "BİY.12.2.3: Genetik bilginin ürüne dönüşüm sürecini çözümleyebilme",
+            "BİY.12.2.4: Genetik yapıdaki değişikliklerin canlı yaşamına etkileri hakkında eleştirel düşünebilme"
+          ]
+        },
+        "inkilap_tarihi": {
+          "name": "T.C. İnkılap Tarihi ve Atatürkçülük (YKS)",
+          "keywords": [
+            "inkılap",
+            "inkilap",
+            "atatürk",
+            "milli mücadele",
+            "cumhuriyet",
+            "soğuk savaş",
+            "yks"
+          ],
+          "themes": [
+            "20. Yüzyıl Başlarında Osmanlı ve Dünya",
+            "Millî Mücadele",
+            "Atatürkçülük ve Türk İnkılabı",
+            "İki Savaş Arası Dönem ve II. Dünya Savaşı",
+            "Soğuk Savaş, Yumuşama ve Küreselleşen Dünya"
+          ]
+        },
+        "cografya": {
+          "name": "Coğrafya (AYT)",
+          "keywords": [
+            "coğrafya",
+            "cografya",
+            "ekstrem",
+            "doğa",
+            "ekonomi",
+            "türkiye ekonomisi",
+            "turizm",
+            "ticaret",
+            "jeopolitik",
+            "ayt"
+          ],
+          "themes": [
+            "1. COĞRAFYANIN DOĞASI",
+            "2. MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+            "3. DOĞAL SİSTEMLER VE SÜREÇLER",
+            "4. BEŞERÎ SİSTEMLER VE SÜREÇLER",
+            "5. EKONOMİK FAALİYETLER VE ETKİLERİ",
+            "6. AFETLER VE SÜRDÜRÜLEBİLİR ÇEVRE",
+            "7. BÖLGELER, ÜLKELER VE KÜRESEL BAĞLANTILAR"
+          ],
+          "outcomes": [
+            "COĞ.12.3.2: Türkiye’de toprak kullanımının etkilerini sorgulayabilme",
+            "COĞ.12.4.2: Kültürel peyzajı sürdürülebilirlik açısından karşılaştırabilme",
+            "COĞ.12.5.2: Küresel ticaretin mekânsal bağlantılarını çözümleyebilme",
+            "COĞ.12.5.3: Turizm faaliyetlerinin dünya ve Türkiye’deki sosyal, kültürel, ekonomik, politik ve çevresel etkilerini sorgulayabilme",
+            "COĞ.12.6.2: Türkiye’deki bitki topluluklarında görülen değişim ve sürekliliği algılayabilme",
+            "COĞ.12.6.3: Türkiye ve farklı gelişmişlik seviyesine sahip ülkelerde çevre sorunlarının önlenmesi amacıyla hazırlanan politika ve uygulamaları karşılaştırabilme",
+            "COĞ.12.6.4: Doğal çevrenin korunması amacıyla yapılan organizasyon ve anlaşmaların etkisine ilişkin bilgi toplayabilme",
+            "COĞ.12.6.5: Dünya veya Türkiye’den örnek bir çevre problemine yönelik çözüm önerisi geliştirebilme",
+            "COĞ.12.6.6: Doğal ve kültürel mirasa yönelik tehditleri ortadan kaldırmak için ihtiyaç duyulan uygulamalara karar verebilme",
+            "COĞ.12.7.2: Örnek ülkelerin ulaşım sistemlerini karşılaştırabilme",
+            "COĞ.12.7.3: Örnek bir ülkeyi ticari faaliyetleri açısından sentezleyebilme",
+            "COĞ.12.7.4: Örnek ülkelerin turizm faaliyetlerini karşılaştırabilme"
+          ]
+        },
+        "din_kulturu": {
+          "name": "Din Kültürü ve Ahlak Bilgisi (YKS)",
+          "keywords": [
+            "din",
+            "islam",
+            "bilim",
+            "anadolu",
+            "tasavvuf",
+            "hint",
+            "çin",
+            "yks"
+          ],
+          "themes": [
+            "İslam ve Bilim",
+            "Anadolu'da İslam",
+            "İslam Düşüncesinde Tasavvufi Yorumlar",
+            "Güncel Dini Meseleler",
+            "Hint ve Çin Dinleri"
+          ]
+        }
+      }
+    }
+  }
+}

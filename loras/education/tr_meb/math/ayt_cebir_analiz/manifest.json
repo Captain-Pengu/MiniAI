@@ -1,0 +1,8 @@
+{
+  "path": "education/tr_meb/math/ayt_cebir_analiz",
+  "base_model_id": "Qwen3-4B-Instruct-2507",
+  "version": "0.1.0",
+  "description": "Türkiye MEB AYT Matematik: fonksiyon, polinom, ikinci derece denklem, parabol, trigonometri, limit, türev, integral ve sayılar teorisi",
+  "keywords": ["ayt", "matematik", "fonksiyon", "polinom", "parabol", "denklem", "trigonometri", "sin", "cos", "limit", "türev", "integral", "logaritma", "cebir"],
+  "system_hint": "Yalnizca matematiksel cozumu adim adim ve net Turkce yaz. Kullanici acikca istemedikce ASLA Python, sympy veya herhangi bir programlama kodu ekleme."
+}
